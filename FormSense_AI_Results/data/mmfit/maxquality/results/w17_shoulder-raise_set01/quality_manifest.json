@@ -1,0 +1,26 @@
+{
+  "sourceVideo": "/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w17_rgb.mp4",
+  "dataset": "MM-Fit",
+  "datasetSource": "https://zenodo.org/records/7672767",
+  "exercise": "shoulder-raise",
+  "promptExercise": "shoulder raises",
+  "labelledReps": 10,
+  "activityLabel": "lateral_shoulder_raises",
+  "sourceStartSeconds": 1712.167,
+  "clipSeconds": 25.633,
+  "nativeSourceVideo": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "nb_frames": "67558"
+  },
+  "settings": {
+    "clip": "Native width, height and FPS; high quality x264 CRF16 slow; audio removed",
+    "MediaPipe": "Every decoded frame at native source FPS; Full landmarker",
+    "Qualcomm": "Pretrained EfficientNet-3D; official 4 Hz feature output; one whole-set pass; no chunking",
+    "generation": "Greedy decoding, official max feedback length 128",
+    "languageModelDevice": "cuda"
+  },
+  "note": "MM-Fit label is supplied to both systems. Rep label used only for evaluation."
+}

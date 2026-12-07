@@ -1,0 +1,17 @@
+{
+  "model": "Qualcomm Stream-VLM (original checkpoint)",
+  "device": "cuda",
+  "exercise": "bicep curls",
+  "wholeSetSinglePass": true,
+  "visualFeatures": 90,
+  "visualFeaturesPerSecond": 4,
+  "maxFeedbackLength": 128,
+  "modelLoadSeconds": 35.63,
+  "inferenceSeconds": 3.69,
+  "peakCudaMemoryAllocatedGiB": 13.62,
+  "peakCudaMemoryReservedGiB": 13.77,
+  "promptType": "exercise name supplied; this is NOT blind exercise recognition",
+  "feedback": [],
+  "status": "complete",
+  "warning": "Generated coaching is unverified; may miss or invent form errors."
+}

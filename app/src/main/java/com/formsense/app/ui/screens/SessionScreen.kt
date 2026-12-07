@@ -47,8 +47,13 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.viewinterop.AndroidView
+import android.widget.VideoView
+import java.io.File
 import com.formsense.app.data.model.ExerciseType
 import com.formsense.app.data.model.FeedbackSeverity
 import com.formsense.app.data.model.FormFeedback
@@ -99,10 +104,12 @@ fun SessionScreen(
             }
             item {
                 CameraPreviewPlaceholder(
+                    exercise = state.exercise,
                     elapsedSeconds = state.elapsedSeconds,
                     usesSimulatedAnalysis = state.usesSimulatedAnalysis,
                     isWebSocketConnected = state.isWebSocketConnected,
                     onCameraFrame = onCameraFrame,
+                    onVideoCompleted = onEndSession,
                 )
             }
             item {
@@ -224,11 +231,15 @@ private fun SessionTopBar(
 
 @Composable
 private fun CameraPreviewPlaceholder(
+    exercise: ExerciseType,
     elapsedSeconds: Long,
     usesSimulatedAnalysis: Boolean,
     isWebSocketConnected: Boolean,
     onCameraFrame: (ImageProxy) -> Unit,
+    onVideoCompleted: () -> Unit,
 ) {
+    val isInInspectionMode = LocalInspectionMode.current
+
     Box(
         modifier = Modifier
             .fillMaxWidth()
@@ -239,10 +250,47 @@ private fun CameraPreviewPlaceholder(
                 ),
             ),
     ) {
-        CameraPreviewSurface(
-            onFrameAvailable = onCameraFrame,
-            modifier = Modifier.fillMaxSize(),
-        )
+        if (!isInInspectionMode) {
+            AndroidView(
+                factory = { ctx ->
+                    VideoView(ctx).apply {
+                        val file = runCatching {
+                            val fileName = when (exercise) {
+                                ExerciseType.Squat -> "videos/Squat_Video.mp4"
+                                ExerciseType.BicepCurl -> "videos/bicep_curl.mp4"
+                                ExerciseType.ShoulderRaise -> "videos/shoulder_raise.mp4"
+                            }
+                            val outFile = File(ctx.cacheDir, "${exercise.routeName}_reference.mp4")
+                            if (outFile.exists()) {
+                                outFile.delete()
+                            }
+                            ctx.assets.open(fileName).use { input ->
+                                outFile.outputStream().use { output ->
+                                    input.copyTo(output)
+                                }
+                            }
+                            outFile
+                        }.getOrNull()
+
+                        if (file != null) {
+                            setVideoPath(file.absolutePath)
+                            setOnPreparedListener { mp ->
+                                mp.start()
+                            }
+                            setOnCompletionListener {
+                                onVideoCompleted()
+                            }
+                        }
+                    }
+                },
+                modifier = Modifier.fillMaxSize(),
+            )
+        } else {
+            CameraPreviewSurface(
+                onFrameAvailable = onCameraFrame,
+                modifier = Modifier.fillMaxSize(),
+            )
+        }
 
         if (usesSimulatedAnalysis) Canvas(modifier = Modifier.fillMaxSize()) {
             val shoulder = Offset(size.width * 0.52f, size.height * 0.28f)

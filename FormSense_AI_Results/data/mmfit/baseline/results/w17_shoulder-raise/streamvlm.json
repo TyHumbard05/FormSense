@@ -1,0 +1,57 @@
+{
+  "model": "Qualcomm Stream-VLM",
+  "device": "cuda",
+  "exercise": "shoulder raises",
+  "feedback": [
+    {
+      "timeSeconds": 4.5,
+      "text": "I'm right here, time to raise those.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 7.25,
+      "text": "I'm keeping my arms down, alright!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 9.75,
+      "text": "You heard me, let's get to it.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 12.0,
+      "text": "I'll wait for you.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 15.75,
+      "text": "Yes, let's go!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 17.92,
+      "text": "Come on, keep your arms straight and your elbows close together.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 20.25,
+      "text": "Don't give up!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 24.5,
+      "text": "Yep, that's it.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    }
+  ],
+  "status": "complete",
+  "warning": "Generated coaching is unverified; may miss or invent form errors."
+}

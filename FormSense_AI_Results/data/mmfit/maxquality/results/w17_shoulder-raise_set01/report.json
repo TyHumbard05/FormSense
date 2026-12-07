@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "1.1",
+  "exercise": "shoulder-raise",
+  "modelVersion": "MediaPipe Full + Qualcomm Stream-VLM (official weights)",
+  "repCount": 0,
+  "repetitions": [],
+  "jointMeasurements": {
+    "left": {
+      "knee": 115.77,
+      "hip": 135.76,
+      "elbow": 148.31,
+      "arm_elevation": 2.66
+    },
+    "right": {
+      "knee": 91.51,
+      "hip": 114.94,
+      "elbow": 174.17,
+      "arm_elevation": 21.62
+    }
+  },
+  "poseAnalysis": {
+    "schemaVersion": "1.0",
+    "exercise": "shoulder-raise",
+    "repCount": 0,
+    "framesProcessed": 769,
+    "framesWithUsablePose": 769,
+    "usablePoseFraction": 1.0,
+    "repetitions": [],
+    "events": [],
+    "lastResult": {
+      "schemaVersion": "1.0",
+      "timestampMillis": 25600,
+      "exercise": "shoulder-raise",
+      "phase": "Descending",
+      "repCount": 0,
+      "formScore": null,
+      "completedRepScore": null,
+      "kneeAngleDegrees": 104,
+      "hipAngleDegrees": 125,
+      "feedback": [],
+      "modelVersion": "formsense-ai-0.1.0-mediapipe-full-rules",
+      "detectionStatus": "ok",
+      "poseConfidence": 0.999,
+      "angles2d": {
+        "left": {
+          "knee": 115.77,
+          "hip": 135.76,
+          "elbow": 148.31,
+          "arm_elevation": 2.66
+        },
+        "right": {
+          "knee": 91.51,
+          "hip": 114.94,
+          "elbow": 174.17,
+          "arm_elevation": 21.62
+        }
+      },
+      "motionSignalAngleDegrees": 2.66,
+      "supportedErrorDetection": "reviewed_rules_only",
+      "formEvaluationValidated": false
+    },
+    "formScore": null,
+    "formEvaluationValidated": false,
+    "warning": "Rep counts/2D angles are experimental. No correctness or medical claim without reviewed labels.",
+    "videoName": "source_quality_clip.mp4",
+    "sampleFps": 30.0,
+    "framesDecoded": 769,
+    "durationSecondsAnalyzed": 25.633,
+    "poseFile": "poses.jsonl",
+    "annotatedVideoFile": "annotated.mp4",
+    "frameSampling": "ALL DECODED FRAMES"
+  },
+  "qualcomm": {
+    "model": "Qualcomm Stream-VLM (original checkpoint)",
+    "device": "cuda",
+    "exercise": "shoulder raises",
+    "wholeSetSinglePass": true,
+    "visualFeatures": 102,
+    "visualFeaturesPerSecond": 4,
+    "maxFeedbackLength": 128,
+    "modelLoadSeconds": 34.71,
+    "inferenceSeconds": 6.93,
+    "peakCudaMemoryAllocatedGiB": 13.71,
+    "peakCudaMemoryReservedGiB": 13.87,
+    "promptType": "exercise name supplied; this is NOT blind exercise recognition",
+    "feedback": [
+      {
+        "timeSeconds": 4.5,
+        "text": "I'm right here to learn some new tricks.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 7.33,
+        "text": "Nice",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 9.0,
+        "text": "Keep your arms above your face.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 10.92,
+        "text": "Don't look at me, look at your shoulders.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 13.5,
+        "text": "Try to keep your head still and focus on the wrists.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 17.5,
+        "text": "There we go, keep it going.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 20.75,
+        "text": "Try to keep your head still next time.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      }
+    ],
+    "status": "complete",
+    "warning": "Generated coaching is unverified; may miss or invent form errors."
+  },
+  "coachingSuggestions": [
+    {
+      "timeSeconds": 4.5,
+      "text": "I'm right here to learn some new tricks.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 7.33,
+      "text": "Nice",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 9.0,
+      "text": "Keep your arms above your face.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 10.92,
+      "text": "Don't look at me, look at your shoulders.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 13.5,
+      "text": "Try to keep your head still and focus on the wrists.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 17.5,
+      "text": "There we go, keep it going.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 20.75,
+      "text": "Try to keep your head still next time.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    }
+  ],
+  "formScore": null,
+  "verifiedFormMistakes": [],
+  "goodOrBadVerified": false,
+  "warnings": [
+    "Qualcomm feedback is a pretrained research-model proposal, NOT verified diagnosis.",
+    "Rep counting is experimental and MediaPipe 2D angles are viewpoint-dependent.",
+    "No automated score or validated form correctness labels are available."
+  ]
+}

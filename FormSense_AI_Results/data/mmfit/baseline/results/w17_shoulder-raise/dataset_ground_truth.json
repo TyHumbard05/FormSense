@@ -1,0 +1,14 @@
+{
+  "start_frame": 51395,
+  "end_frame": 52104,
+  "gt_reps": 10,
+  "activity": "lateral_shoulder_raises",
+  "start_seconds": 1712.167,
+  "duration_seconds": 25.633,
+  "full_set_in_clip": true,
+  "dataset": "MM-Fit",
+  "dataset_record": "https://zenodo.org/records/7672767",
+  "video_id": "w17",
+  "exercise": "shoulder-raise",
+  "warning": "Ground-truth reps apply only to the full set; frame timing is approximate and must be reviewed."
+}

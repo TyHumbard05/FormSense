@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "1.0",
+  "exercise": "squat",
+  "repCount": 2,
+  "framesProcessed": 2229,
+  "framesWithUsablePose": 969,
+  "usablePoseFraction": 0.435,
+  "repetitions": [
+    {
+      "repNumber": 1,
+      "endMillis": 36366,
+      "estimatedDurationMs": 31766,
+      "motionMinAngleDegrees": 95.19,
+      "motionMaxAngleDegrees": 162.94,
+      "feedback": []
+    },
+    {
+      "repNumber": 2,
+      "endMillis": 62833,
+      "estimatedDurationMs": 3233,
+      "motionMinAngleDegrees": 76.18,
+      "motionMaxAngleDegrees": 163.64,
+      "feedback": []
+    }
+  ],
+  "events": [
+    {
+      "timestampMillis": 0,
+      "type": "camera_visibility",
+      "status": "no_person"
+    },
+    {
+      "timestampMillis": 1966,
+      "type": "camera_visibility",
+      "status": "no_person"
+    },
+    {
+      "timestampMillis": 3966,
+      "type": "camera_visibility",
+      "status": "no_person"
+    },
+    {
+      "timestampMillis": 5966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 7966,
+      "type": "camera_visibility",
+      "status": "no_person"
+    },
+    {
+      "timestampMillis": 11966,
+      "type": "camera_visibility",
+      "status": "insufficient_joint_visibility"
+    },
+    {
+      "timestampMillis": 13966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 23966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 25966,
+      "type": "camera_visibility",
+      "status": "insufficient_joint_visibility"
+    },
+    {
+      "timestampMillis": 27966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 29966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 36366,
+      "type": "rep_completed",
+      "repNumber": 1
+    },
+    {
+      "timestampMillis": 37966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 39966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 41966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 43966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 45966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 47966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 49966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 51966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    },
+    {
+      "timestampMillis": 62833,
+      "type": "rep_completed",
+      "repNumber": 2
+    },
+    {
+      "timestampMillis": 67966,
+      "type": "camera_visibility",
+      "status": "insufficient_joint_visibility"
+    },
+    {
+      "timestampMillis": 69966,
+      "type": "camera_visibility",
+      "status": "no_person"
+    },
+    {
+      "timestampMillis": 71966,
+      "type": "camera_visibility",
+      "status": "no_person"
+    },
+    {
+      "timestampMillis": 73966,
+      "type": "camera_visibility",
+      "status": "multiple_people"
+    }
+  ],
+  "lastResult": {
+    "schemaVersion": "1.0",
+    "timestampMillis": 74266,
+    "exercise": "squat",
+    "phase": "Ready",
+    "repCount": 2,
+    "formScore": null,
+    "completedRepScore": null,
+    "kneeAngleDegrees": null,
+    "hipAngleDegrees": null,
+    "feedback": [
+      {
+        "code": "camera_visibility",
+        "title": "Adjust camera",
+        "message": "Make sure your full body and moving joints are visible before continuing.",
+        "severity": "Coaching",
+        "source": "visibility_check"
+      }
+    ],
+    "modelVersion": "formsense-ai-0.1.0-mediapipe-full-rules",
+    "detectionStatus": "insufficient_joint_visibility",
+    "poseConfidence": 0.0,
+    "angles2d": {
+      "left": {
+        "knee": null,
+        "hip": null,
+        "elbow": null,
+        "arm_elevation": null
+      },
+      "right": {
+        "knee": null,
+        "hip": null,
+        "elbow": null,
+        "arm_elevation": null
+      }
+    },
+    "motionSignalAngleDegrees": null,
+    "supportedErrorDetection": "reviewed_rules_only",
+    "formEvaluationValidated": false
+  },
+  "formScore": null,
+  "formEvaluationValidated": false,
+  "warning": "Rep counts/2D angles are experimental. No correctness or medical claim without reviewed labels.",
+  "videoName": "source_quality_clip.mp4",
+  "sampleFps": 30.0,
+  "framesDecoded": 2229,
+  "durationSecondsAnalyzed": 74.3,
+  "poseFile": "poses.jsonl",
+  "annotatedVideoFile": "annotated.mp4",
+  "frameSampling": "ALL DECODED FRAMES"
+}

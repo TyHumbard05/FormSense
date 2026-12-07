@@ -1,0 +1,375 @@
+{
+  "schemaVersion": "1.1",
+  "exercise": "squat",
+  "modelVersion": "MediaPipe Full + Qualcomm Stream-VLM (official weights)",
+  "repCount": 10,
+  "repetitions": [
+    {
+      "repNumber": 1,
+      "endMillis": 2375,
+      "estimatedDurationMs": 1125,
+      "motionMinAngleDegrees": 106.2,
+      "motionMaxAngleDegrees": 168.99,
+      "feedback": []
+    },
+    {
+      "repNumber": 2,
+      "endMillis": 4000,
+      "estimatedDurationMs": 813,
+      "motionMinAngleDegrees": 113.17,
+      "motionMaxAngleDegrees": 162.4,
+      "feedback": []
+    },
+    {
+      "repNumber": 3,
+      "endMillis": 5750,
+      "estimatedDurationMs": 875,
+      "motionMinAngleDegrees": 109.9,
+      "motionMaxAngleDegrees": 168.81,
+      "feedback": []
+    },
+    {
+      "repNumber": 4,
+      "endMillis": 7375,
+      "estimatedDurationMs": 938,
+      "motionMinAngleDegrees": 109.84,
+      "motionMaxAngleDegrees": 168.65,
+      "feedback": []
+    },
+    {
+      "repNumber": 5,
+      "endMillis": 8937,
+      "estimatedDurationMs": 1000,
+      "motionMinAngleDegrees": 114.71,
+      "motionMaxAngleDegrees": 169.47,
+      "feedback": []
+    },
+    {
+      "repNumber": 6,
+      "endMillis": 10625,
+      "estimatedDurationMs": 1000,
+      "motionMinAngleDegrees": 108.71,
+      "motionMaxAngleDegrees": 166.44,
+      "feedback": []
+    },
+    {
+      "repNumber": 7,
+      "endMillis": 12187,
+      "estimatedDurationMs": 937,
+      "motionMinAngleDegrees": 105.09,
+      "motionMaxAngleDegrees": 167.22,
+      "feedback": []
+    },
+    {
+      "repNumber": 8,
+      "endMillis": 13750,
+      "estimatedDurationMs": 875,
+      "motionMinAngleDegrees": 107.14,
+      "motionMaxAngleDegrees": 167.0,
+      "feedback": []
+    },
+    {
+      "repNumber": 9,
+      "endMillis": 15437,
+      "estimatedDurationMs": 937,
+      "motionMinAngleDegrees": 110.93,
+      "motionMaxAngleDegrees": 171.52,
+      "feedback": []
+    },
+    {
+      "repNumber": 10,
+      "endMillis": 17000,
+      "estimatedDurationMs": 875,
+      "motionMinAngleDegrees": 106.84,
+      "motionMaxAngleDegrees": 162.48,
+      "feedback": []
+    }
+  ],
+  "jointMeasurements": {
+    "left": {
+      "knee": 173.24,
+      "hip": 168.38,
+      "elbow": 178.32,
+      "arm_elevation": 14.71
+    },
+    "right": {
+      "knee": 177.71,
+      "hip": 175.2,
+      "elbow": 162.13,
+      "arm_elevation": 7.82
+    }
+  },
+  "poseAnalysis": {
+    "schemaVersion": "1.0",
+    "exercise": "squat",
+    "repCount": 10,
+    "framesProcessed": 223,
+    "framesWithUsablePose": 223,
+    "usablePoseFraction": 1.0,
+    "repetitions": [
+      {
+        "repNumber": 1,
+        "endMillis": 2375,
+        "estimatedDurationMs": 1125,
+        "motionMinAngleDegrees": 106.2,
+        "motionMaxAngleDegrees": 168.99,
+        "feedback": []
+      },
+      {
+        "repNumber": 2,
+        "endMillis": 4000,
+        "estimatedDurationMs": 813,
+        "motionMinAngleDegrees": 113.17,
+        "motionMaxAngleDegrees": 162.4,
+        "feedback": []
+      },
+      {
+        "repNumber": 3,
+        "endMillis": 5750,
+        "estimatedDurationMs": 875,
+        "motionMinAngleDegrees": 109.9,
+        "motionMaxAngleDegrees": 168.81,
+        "feedback": []
+      },
+      {
+        "repNumber": 4,
+        "endMillis": 7375,
+        "estimatedDurationMs": 938,
+        "motionMinAngleDegrees": 109.84,
+        "motionMaxAngleDegrees": 168.65,
+        "feedback": []
+      },
+      {
+        "repNumber": 5,
+        "endMillis": 8937,
+        "estimatedDurationMs": 1000,
+        "motionMinAngleDegrees": 114.71,
+        "motionMaxAngleDegrees": 169.47,
+        "feedback": []
+      },
+      {
+        "repNumber": 6,
+        "endMillis": 10625,
+        "estimatedDurationMs": 1000,
+        "motionMinAngleDegrees": 108.71,
+        "motionMaxAngleDegrees": 166.44,
+        "feedback": []
+      },
+      {
+        "repNumber": 7,
+        "endMillis": 12187,
+        "estimatedDurationMs": 937,
+        "motionMinAngleDegrees": 105.09,
+        "motionMaxAngleDegrees": 167.22,
+        "feedback": []
+      },
+      {
+        "repNumber": 8,
+        "endMillis": 13750,
+        "estimatedDurationMs": 875,
+        "motionMinAngleDegrees": 107.14,
+        "motionMaxAngleDegrees": 167.0,
+        "feedback": []
+      },
+      {
+        "repNumber": 9,
+        "endMillis": 15437,
+        "estimatedDurationMs": 937,
+        "motionMinAngleDegrees": 110.93,
+        "motionMaxAngleDegrees": 171.52,
+        "feedback": []
+      },
+      {
+        "repNumber": 10,
+        "endMillis": 17000,
+        "estimatedDurationMs": 875,
+        "motionMinAngleDegrees": 106.84,
+        "motionMaxAngleDegrees": 162.48,
+        "feedback": []
+      }
+    ],
+    "events": [
+      {
+        "timestampMillis": 2375,
+        "type": "rep_completed",
+        "repNumber": 1
+      },
+      {
+        "timestampMillis": 4000,
+        "type": "rep_completed",
+        "repNumber": 2
+      },
+      {
+        "timestampMillis": 5750,
+        "type": "rep_completed",
+        "repNumber": 3
+      },
+      {
+        "timestampMillis": 7375,
+        "type": "rep_completed",
+        "repNumber": 4
+      },
+      {
+        "timestampMillis": 8937,
+        "type": "rep_completed",
+        "repNumber": 5
+      },
+      {
+        "timestampMillis": 10625,
+        "type": "rep_completed",
+        "repNumber": 6
+      },
+      {
+        "timestampMillis": 12187,
+        "type": "rep_completed",
+        "repNumber": 7
+      },
+      {
+        "timestampMillis": 13750,
+        "type": "rep_completed",
+        "repNumber": 8
+      },
+      {
+        "timestampMillis": 15437,
+        "type": "rep_completed",
+        "repNumber": 9
+      },
+      {
+        "timestampMillis": 17000,
+        "type": "rep_completed",
+        "repNumber": 10
+      }
+    ],
+    "lastResult": {
+      "schemaVersion": "1.0",
+      "timestampMillis": 18500,
+      "exercise": "squat",
+      "phase": "Descending",
+      "repCount": 10,
+      "formScore": null,
+      "completedRepScore": null,
+      "kneeAngleDegrees": 175,
+      "hipAngleDegrees": 172,
+      "feedback": [],
+      "modelVersion": "formsense-ai-0.1.0-mediapipe-full-rules",
+      "detectionStatus": "ok",
+      "poseConfidence": 0.998,
+      "angles2d": {
+        "left": {
+          "knee": 173.24,
+          "hip": 168.38,
+          "elbow": 178.32,
+          "arm_elevation": 14.71
+        },
+        "right": {
+          "knee": 177.71,
+          "hip": 175.2,
+          "elbow": 162.13,
+          "arm_elevation": 7.82
+        }
+      },
+      "motionSignalAngleDegrees": 173.24,
+      "supportedErrorDetection": "reviewed_rules_only",
+      "formEvaluationValidated": false
+    },
+    "formScore": null,
+    "formEvaluationValidated": false,
+    "warning": "Rep counts/2D angles are experimental. No correctness or medical claim without reviewed labels.",
+    "videoName": "w19_squat.mp4",
+    "sampleFps": 12.0,
+    "durationSecondsAnalyzed": 18.56,
+    "poseFile": "poses.jsonl",
+    "annotatedVideoFile": "annotated.mp4"
+  },
+  "qualcomm": {
+    "model": "Qualcomm Stream-VLM",
+    "device": "cuda",
+    "exercise": "squats",
+    "feedback": [
+      {
+        "timeSeconds": 5.69,
+        "text": "Let's go, I need you to go deep on those squats.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 9.11,
+        "text": "Come on! I need you to get those legs down low.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 11.77,
+        "text": "I am still waiting for those squats.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 12.69,
+        "text": "Let's get started!",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 14.77,
+        "text": "Good. Keep your hands on your top of your head and look straight ahead.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 17.69,
+        "text": "Focus on your form and we can add in the squats later.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      }
+    ],
+    "status": "complete",
+    "warning": "Generated coaching is unverified; may miss or invent form errors."
+  },
+  "coachingSuggestions": [
+    {
+      "timeSeconds": 5.69,
+      "text": "Let's go, I need you to go deep on those squats.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 9.11,
+      "text": "Come on! I need you to get those legs down low.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 11.77,
+      "text": "I am still waiting for those squats.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 12.69,
+      "text": "Let's get started!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 14.77,
+      "text": "Good. Keep your hands on your top of your head and look straight ahead.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 17.69,
+      "text": "Focus on your form and we can add in the squats later.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    }
+  ],
+  "formScore": null,
+  "verifiedFormMistakes": [],
+  "goodOrBadVerified": false,
+  "warnings": [
+    "Qualcomm feedback is a pretrained research-model proposal, NOT verified diagnosis.",
+    "Rep counting is experimental and MediaPipe 2D angles are viewpoint-dependent.",
+    "No automated score or validated form correctness labels are available."
+  ]
+}

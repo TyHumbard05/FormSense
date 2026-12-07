@@ -1,0 +1,60 @@
+{
+  "model": "Qualcomm Stream-VLM (original checkpoint)",
+  "device": "cuda",
+  "exercise": "shoulder raises",
+  "wholeSetSinglePass": true,
+  "visualFeatures": 102,
+  "visualFeaturesPerSecond": 4,
+  "maxFeedbackLength": 128,
+  "modelLoadSeconds": 34.71,
+  "inferenceSeconds": 6.93,
+  "peakCudaMemoryAllocatedGiB": 13.71,
+  "peakCudaMemoryReservedGiB": 13.87,
+  "promptType": "exercise name supplied; this is NOT blind exercise recognition",
+  "feedback": [
+    {
+      "timeSeconds": 4.5,
+      "text": "I'm right here to learn some new tricks.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 7.33,
+      "text": "Nice",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 9.0,
+      "text": "Keep your arms above your face.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 10.92,
+      "text": "Don't look at me, look at your shoulders.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 13.5,
+      "text": "Try to keep your head still and focus on the wrists.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 17.5,
+      "text": "There we go, keep it going.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 20.75,
+      "text": "Try to keep your head still next time.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    }
+  ],
+  "status": "complete",
+  "warning": "Generated coaching is unverified; may miss or invent form errors."
+}

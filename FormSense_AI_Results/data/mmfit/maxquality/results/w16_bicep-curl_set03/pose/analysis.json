@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0",
+  "exercise": "bicep-curl",
+  "repCount": 6,
+  "framesProcessed": 820,
+  "framesWithUsablePose": 819,
+  "usablePoseFraction": 0.999,
+  "repetitions": [
+    {
+      "repNumber": 1,
+      "endMillis": 5233,
+      "estimatedDurationMs": 3300,
+      "motionMinAngleDegrees": 2.03,
+      "motionMaxAngleDegrees": 149.45,
+      "feedback": []
+    },
+    {
+      "repNumber": 2,
+      "endMillis": 7266,
+      "estimatedDurationMs": 433,
+      "motionMinAngleDegrees": 31.77,
+      "motionMaxAngleDegrees": 169.36,
+      "feedback": []
+    },
+    {
+      "repNumber": 3,
+      "endMillis": 10366,
+      "estimatedDurationMs": 1266,
+      "motionMinAngleDegrees": 7.1,
+      "motionMaxAngleDegrees": 151.21,
+      "feedback": []
+    },
+    {
+      "repNumber": 4,
+      "endMillis": 15533,
+      "estimatedDurationMs": 1433,
+      "motionMinAngleDegrees": 1.34,
+      "motionMaxAngleDegrees": 153.76,
+      "feedback": []
+    },
+    {
+      "repNumber": 5,
+      "endMillis": 20666,
+      "estimatedDurationMs": 3500,
+      "motionMinAngleDegrees": 3.44,
+      "motionMaxAngleDegrees": 152.79,
+      "feedback": []
+    },
+    {
+      "repNumber": 6,
+      "endMillis": 22666,
+      "estimatedDurationMs": 133,
+      "motionMinAngleDegrees": 32.53,
+      "motionMaxAngleDegrees": 166.27,
+      "feedback": []
+    }
+  ],
+  "events": [
+    {
+      "timestampMillis": 5233,
+      "type": "rep_completed",
+      "repNumber": 1
+    },
+    {
+      "timestampMillis": 7266,
+      "type": "rep_completed",
+      "repNumber": 2
+    },
+    {
+      "timestampMillis": 10366,
+      "type": "rep_completed",
+      "repNumber": 3
+    },
+    {
+      "timestampMillis": 15533,
+      "type": "rep_completed",
+      "repNumber": 4
+    },
+    {
+      "timestampMillis": 20666,
+      "type": "rep_completed",
+      "repNumber": 5
+    },
+    {
+      "timestampMillis": 22666,
+      "type": "rep_completed",
+      "repNumber": 6
+    }
+  ],
+  "lastResult": {
+    "schemaVersion": "1.0",
+    "timestampMillis": 27300,
+    "exercise": "bicep-curl",
+    "phase": "Descending",
+    "repCount": 6,
+    "formScore": null,
+    "completedRepScore": null,
+    "kneeAngleDegrees": 174,
+    "hipAngleDegrees": 171,
+    "feedback": [],
+    "modelVersion": "formsense-ai-0.1.0-mediapipe-full-rules",
+    "detectionStatus": "ok",
+    "poseConfidence": 0.995,
+    "angles2d": {
+      "left": {
+        "knee": 171.51,
+        "hip": 168.29,
+        "elbow": 179.13,
+        "arm_elevation": 21.4
+      },
+      "right": {
+        "knee": 176.23,
+        "hip": 173.82,
+        "elbow": 166.13,
+        "arm_elevation": 11.73
+      }
+    },
+    "motionSignalAngleDegrees": 179.13,
+    "supportedErrorDetection": "reviewed_rules_only",
+    "formEvaluationValidated": false
+  },
+  "formScore": null,
+  "formEvaluationValidated": false,
+  "warning": "Rep counts/2D angles are experimental. No correctness or medical claim without reviewed labels.",
+  "videoName": "source_quality_clip.mp4",
+  "sampleFps": 30.0,
+  "framesDecoded": 820,
+  "durationSecondsAnalyzed": 27.333,
+  "poseFile": "poses.jsonl",
+  "annotatedVideoFile": "annotated.mp4",
+  "frameSampling": "ALL DECODED FRAMES"
+}

@@ -1,0 +1,993 @@
+{
+  "description": "FormSense complete existing video/AI results handoff",
+  "generated_utc": "2026-12-07T01:59:06.018246+00:00",
+  "file_count_excluding_manifest": 246,
+  "total_original_bytes": 3276746511,
+  "warnings": [],
+  "files": {
+    "code/ai/README.md": {
+      "sha256": "b82101a493a057bc9b2931a7fc8c286021bc9f76f6a1edceeece38503f1dbde1",
+      "bytes": 4579
+    },
+    "code/ai/STREAMVLM_SETUP.md": {
+      "sha256": "2b6eb4466bf370dc7348a7d1de827ee3f20af7c1efe9846309c905591ffec2a6",
+      "bytes": 9765
+    },
+    "code/ai/docs/API_CONTRACT.md": {
+      "sha256": "639b2024399068343dd2195f9813e7a08e2fdf1cfdc793c081906bcc168b797a",
+      "bytes": 4279
+    },
+    "code/ai/examples/analysis_no_person_example.json": {
+      "sha256": "c0b6998a8d8ccc1be5f88181f9b85c01ef615fc139953989d528e527e104d08d",
+      "bytes": 742
+    },
+    "code/ai/examples/coaching_rules_TEMPLATE.csv": {
+      "sha256": "070a3cbface2e3b87950a522885891c0b8adce0f2dffc2bde1732c5be9cd5250",
+      "bytes": 459
+    },
+    "code/ai/examples/reviewed_training_manifest_TEMPLATE.jsonl": {
+      "sha256": "7a4e94338ec3acf19b3e8a1d6bdbe01bde901dfd4f07a8e0d8ad4a2d2ccbcb78",
+      "bytes": 366
+    },
+    "code/ai/formsense_ai/__init__.py": {
+      "sha256": "ff4a5cc3224cbba797fb610f24d47be99ba48db7309eb88d744fbd3d2975ffc3",
+      "bytes": 106
+    },
+    "code/ai/formsense_ai/api.py": {
+      "sha256": "2d38d63ffdd4eea7743fa5f32dc4d7bbb709c8e3607d7a8f245994a26ea3cf8b",
+      "bytes": 5759
+    },
+    "code/ai/formsense_ai/cli.py": {
+      "sha256": "f6ee961670f263a4bc234aaed4ef2251fca759ea2d5c56fd9d285f65ab324b98",
+      "bytes": 1535
+    },
+    "code/ai/formsense_ai/coaching.py": {
+      "sha256": "0974d6ae68cd33f1dba9aeac51dcf6754be771658223c713d336de2036e14fd3",
+      "bytes": 2178
+    },
+    "code/ai/formsense_ai/engine.py": {
+      "sha256": "b11053c1fe6997191e90bc95b9a72a1779b46a78724ef18218edc225889913d3",
+      "bytes": 4573
+    },
+    "code/ai/formsense_ai/geometry.py": {
+      "sha256": "ff4d603330515bdbabb43bb313e00195993a9a7117804de5ee6e8200eb7dfcf0",
+      "bytes": 4445
+    },
+    "code/ai/formsense_ai/geometry.py.before-bilateral-fix": {
+      "sha256": "eb7146c3682b0292a0e980eafd58634a875d5e994ae7eb7ef30c945234e1a089",
+      "bytes": 3802
+    },
+    "code/ai/formsense_ai/pose.py": {
+      "sha256": "4e6bd89d8570e33edb9426abb72e7566ec2cfe4d3a93b2c3d6740853ace97290",
+      "bytes": 2124
+    },
+    "code/ai/formsense_ai/reps.py": {
+      "sha256": "7efefc3c260c68e075a50e08023415260f0886ebd2e37395cdbd566577184b63",
+      "bytes": 4923
+    },
+    "code/ai/formsense_ai/specialist.py": {
+      "sha256": "9139beee322aea6d571ac264de02e54a339d47da79bcba4e324e6a590e59cce8",
+      "bytes": 8918
+    },
+    "code/ai/formsense_ai/video.py": {
+      "sha256": "067316109b1b81d90a93b388544979cf4c2f0974b50471434dbc794cadc42bd5",
+      "bytes": 3883
+    },
+    "code/ai/pyproject.toml": {
+      "sha256": "c46eff18a3b74b85b54d358732f8fad80fbcf8b9f34c3d9e29721ddd11a4835a",
+      "bytes": 846
+    },
+    "code/ai/scripts/doctor.py": {
+      "sha256": "46b98ba1d3d29e99de6bba8fc5c70a680b0a740fb7f1014b8f4d53009d45690a",
+      "bytes": 764
+    },
+    "code/ai/scripts/doctor_streamvlm.sh": {
+      "sha256": "4153743f284cce2fca1da18e7df50203aabadc50162062ac296143cfb51eb4e2",
+      "bytes": 784
+    },
+    "code/ai/scripts/download_fitcoach_research.py": {
+      "sha256": "f2ec520325ae0232ef02d50ebd8c9ef28c6253449ee6021a6317c35dc0d21112",
+      "bytes": 2075
+    },
+    "code/ai/scripts/download_models.py": {
+      "sha256": "f8abd0d852cbe4813a78f48457607948c587ac653a01e8e195ad69c3a0bdb491",
+      "bytes": 1263
+    },
+    "code/ai/scripts/install.sh": {
+      "sha256": "de5649d30311f32278cbab5a3e55662343c434d73718a083d0800f842043ff65",
+      "bytes": 315
+    },
+    "code/ai/scripts/install_all_streamvlm.sh": {
+      "sha256": "ec8e37d4cfaee78f439105cf01914aefbfc97543af1a984a5cf6be4530e21b76",
+      "bytes": 3273
+    },
+    "code/ai/scripts/install_all_streamvlm.sh.before-cdi-fix": {
+      "sha256": "8c1a2bf11f54d55043e14c367ed25db1a2cdf583a2a43c5a6943a8070739f325",
+      "bytes": 3222
+    },
+    "code/ai/scripts/install_qualcomm_compat.sh": {
+      "sha256": "76cdcbda637fff51e2add7eed031200cd949d5f782d38e4d38242dfe6c32d5dc",
+      "bytes": 3633
+    },
+    "code/ai/scripts/install_qualcomm_compat.sh.before-cdi-fix": {
+      "sha256": "f8c7c32ee1fc0f7b9b47f97baf8734017d2a61fa3fd919f88000c54d581ec620",
+      "bytes": 3531
+    },
+    "code/ai/scripts/install_training.sh": {
+      "sha256": "d70b8a423ee0213c64fb3809b32497ad70c2990fab90ec814ec18d309750dbed",
+      "bytes": 597
+    },
+    "code/ai/scripts/mediapipe_maxquality.py": {
+      "sha256": "061a48bb9ef2b787905c2bc8b299efe92a7f5ee458463a8296ab92a86255f37c",
+      "bytes": 3160
+    },
+    "code/ai/scripts/optional_llm_draft.py": {
+      "sha256": "d110f94f10b1bd7fcba5cc49989c5846560d4636aef2d833594140c797e98a32",
+      "bytes": 1700
+    },
+    "code/ai/scripts/predict_specialist.py": {
+      "sha256": "40025940a6ad7b7a9ee4951afd91b98a48bc14bc2551ba2ddcffef4708949d37",
+      "bytes": 391
+    },
+    "code/ai/scripts/qualcomm_api.py": {
+      "sha256": "705be1544b8e77d7359b7ccae4875d6fc9cb52d52c1b60d54ad9bc117063fde9",
+      "bytes": 4685
+    },
+    "code/ai/scripts/qualcomm_prepare_video.py": {
+      "sha256": "0be40873fe076e563ecdb27bf95a1c7aee58c3255288c34393397c5c3b80c83b",
+      "bytes": 1374
+    },
+    "code/ai/scripts/qualcomm_prepare_video.py.before-ns-fix": {
+      "sha256": "fb3b1f7889c42d1d2e78810ae612494f207b6673f279ab161e658ee6bc5095b0",
+      "bytes": 1334
+    },
+    "code/ai/scripts/run_mmfit_all.sh": {
+      "sha256": "c452d4005bd3cb9371c8e0f3cb3d7cc24e6493dc6d992c9f703ee2174e630b48",
+      "bytes": 941
+    },
+    "code/ai/scripts/run_mmfit_maxquality.py": {
+      "sha256": "4191d20ece5d3c32b22dbc7ec36b477a69fd958346f9fab8704f71e03994b781",
+      "bytes": 12999
+    },
+    "code/ai/scripts/run_mmfit_maxquality.py.before-resume-fix": {
+      "sha256": "2370eb745271cdfa099574f1fb8e7776b5ab00e7d57cb59fd0fb4b0859fd8c6e",
+      "bytes": 12605
+    },
+    "code/ai/scripts/run_streamvlm_video.sh": {
+      "sha256": "34613349411495ff28e8799d8f97688995df98646886175ea2714e2d07e02b2c",
+      "bytes": 5378
+    },
+    "code/ai/scripts/run_streamvlm_video.sh.before-cache-fix": {
+      "sha256": "02b96c3c0614b3a0a28773258aa6e637c3637b419e0cbd307fbbc33335f9178e",
+      "bytes": 4003
+    },
+    "code/ai/scripts/run_streamvlm_video.sh.before-cdi-fix": {
+      "sha256": "a4db30e25dbad3ff53dbf6e104bda9bfe26915a1df929a5cfb5ba8e2e12ba09e",
+      "bytes": 3952
+    },
+    "code/ai/scripts/setup_qualcomm_research.sh": {
+      "sha256": "9a328ed825920876c5e972161578cf9cf3f37176407079fb9fc07f99762f6288",
+      "bytes": 1145
+    },
+    "code/ai/scripts/streamvlm_assets.py": {
+      "sha256": "62c07a659c50617fa99fbe91939a767c7c7dca5e29715baa5ae3d2a8a8221446",
+      "bytes": 5013
+    },
+    "code/ai/scripts/streamvlm_assets.py.backup": {
+      "sha256": "e2771b62370d7909156a8f1d4b1f37fa27d84615f3f6bdad3fd589f84f9bc6c9",
+      "bytes": 5014
+    },
+    "code/ai/scripts/streamvlm_infer.py": {
+      "sha256": "f34dc92d90e617402dbd8f325fc52dc26b9c0e6aa809b9cf0ac38e5258b7a34d",
+      "bytes": 6980
+    },
+    "code/ai/scripts/streamvlm_infer.py.before-time-fix": {
+      "sha256": "6a02271d008d11dc5a2f16e419b9e0723f99c6465e17c2136e9c8f7cae08fc61",
+      "bytes": 6970
+    },
+    "code/ai/scripts/streamvlm_infer_maxquality.py": {
+      "sha256": "d1b6a845d6eec10d88ea2ee4398152fb9c6bfabfba26f524b0ebf7cff525efc1",
+      "bytes": 5311
+    },
+    "code/ai/scripts/streamvlm_merge.py": {
+      "sha256": "6255e1d1be9ee10e7bd86c2f57c188a0c5fa44bcc7327af350db7753980a2953",
+      "bytes": 1520
+    },
+    "code/ai/scripts/test_mmfit.py": {
+      "sha256": "c6585a920e42b5c65d872770cbf397386a31b639766f34a16e5dbcb581d6b822",
+      "bytes": 14584
+    },
+    "code/ai/scripts/test_mmfit_offline.py": {
+      "sha256": "f15816ad9c27e29ea298c5b17c38461a8f810cf6097d104d0d94e35392ea9818",
+      "bytes": 1635
+    },
+    "code/ai/scripts/train_specialist.py": {
+      "sha256": "52b98c2afc14a8c456c7a6d04226e9a477fa1f8d4b7b95da10231b034eafbb2b",
+      "bytes": 496
+    },
+    "code/ai/tests/test_api.py": {
+      "sha256": "02a3360c73cbe0327285b72f939a37a75650217faa55aea9404a0afc9fb402ee",
+      "bytes": 1152
+    },
+    "code/ai/tests/test_engine.py": {
+      "sha256": "0d76c3aa74da993a369dec08475453fc506f147a993a9a28c2c053820a1e88ff",
+      "bytes": 2701
+    },
+    "code/ai/tests/test_specialist.py": {
+      "sha256": "0afecd2983def4b98e68f7ac6a131fa2e847a4f815cef255f17fb0d5817e9001",
+      "bytes": 705
+    },
+    "code/ai/tests/test_streamvlm_install.py": {
+      "sha256": "80426240a39f7ab76b14a9dd60edb0d060cad3aaf48a7039587721b9fbaaeb4c",
+      "bytes": 2108
+    },
+    "code/ai/tests/test_video.py": {
+      "sha256": "97caccceecb35daca36d5293859c673fc21e5f8daa04d83763111f79d6511972",
+      "bytes": 952
+    },
+    "data/mmfit/baseline/clips/w16_bicep-curl.mp4": {
+      "sha256": "05e54cdd07bd1030e56b687031bfd3e51c680d16123cb11045c1e617fbb48e63",
+      "bytes": 2617224
+    },
+    "data/mmfit/baseline/clips/w17_shoulder-raise.mp4": {
+      "sha256": "62438e82bf2bc1b2a4444ef1d04157c8a326867c77d7536a70566a46acaa740c",
+      "bytes": 1582173
+    },
+    "data/mmfit/baseline/clips/w19_squat.mp4": {
+      "sha256": "9576203a90aecf0a158f4bdbbfc183f2b41ea846f12981bb7d681999029d5395",
+      "bytes": 1009243
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/dataset_ground_truth.json": {
+      "sha256": "c9540707474f45b2d6c9eb1a58797324d738dde1260e3b4ef62ef46c4f9d9fa9",
+      "bytes": 421
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/inference.log": {
+      "sha256": "c6051e0651b6d2bf66273c75825b2c359ac06aed239c4a4db46f58b15e94a451",
+      "bytes": 4202
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/pose/analysis.json": {
+      "sha256": "57cc556afc513cde2df386adc24e383a8de59a7f3c35a7712952c1d1ace4ad0a",
+      "bytes": 2801
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/pose/annotated.mp4": {
+      "sha256": "63ca3fefd1dad202923c3c115a0370948e8d9c97b57e000d8af7cf044f76acf0",
+      "bytes": 7079385
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/pose/poses.jsonl": {
+      "sha256": "cf2b946b5a932f04fcc8598fb6ae57bd99531dfc1a3175deca799a7a710e1b1e",
+      "bytes": 1583047
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/report.json": {
+      "sha256": "aa962221888773aa7cae89a20a51f1eb8fd62efc191229d48581f403aa1c09f4",
+      "bytes": 5402
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/streamvlm.json": {
+      "sha256": "83f9f8d652f648daa4319234857dcba94045ba3c76c017c8dab945004bf11663",
+      "bytes": 367
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/upstream_work/9999.mp4": {
+      "sha256": "05e54cdd07bd1030e56b687031bfd3e51c680d16123cb11045c1e617fbb48e63",
+      "bytes": 2617224
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/upstream_work/9999_timestamps.npy": {
+      "sha256": "aabb5807fb7d299970c1e54c3245955078a6a4c7f5fd833ff23508f68838e453",
+      "bytes": 3624
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "f2cc3ab42d38ee128f45f615d3d0d4069583bba15f37195068c0936cdf1e995f",
+      "bytes": 19532928
+    },
+    "data/mmfit/baseline/results/w16_bicep-curl/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "5458d80a1a0ec1d78c97c6325041c3a2c7a3008412af2833524b6f2b92c8a3df",
+      "bytes": 1000
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/dataset_ground_truth.json": {
+      "sha256": "c64a0731ffa3d5b7affbf6d0e11a6e433e57821eaec57859eb00b9a4be388718",
+      "bytes": 439
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/inference.log": {
+      "sha256": "165c8843e00bc436eabcc808e63e727cc8bbf916a64982868a01892544cd89c0",
+      "bytes": 4224
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/pose/analysis.json": {
+      "sha256": "7e6e70b912a0ef80f59ca48af2d94549ee3e987253f53732e49d19139bcbfa1e",
+      "bytes": 1357
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/pose/annotated.mp4": {
+      "sha256": "7e0ad3c8bb23bfdc24896b2a3f010ddaf73e02243f86cfc5ad9c759134d01859",
+      "bytes": 4957931
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/pose/poses.jsonl": {
+      "sha256": "b948fb16674ae19301830d02764103ef67eca3887fbcc4be3480ea7bdf9dd1ed",
+      "bytes": 1485456
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/report.json": {
+      "sha256": "df16fe1f7b20cb650bfd790e5af0a499d7d5442978293ae07053e335af3cee43",
+      "bytes": 5011
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/streamvlm.json": {
+      "sha256": "f9075405f5d2f38d21385244a7c87d78147f6338d784c49558690ce551bef892",
+      "bytes": 1402
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/upstream_work/9999.mp4": {
+      "sha256": "62438e82bf2bc1b2a4444ef1d04157c8a326867c77d7536a70566a46acaa740c",
+      "bytes": 1582173
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/upstream_work/9999_timestamps.npy": {
+      "sha256": "d1dc324fa46109e5c69446285a3375fbb2805976580ddd7b982d27345b58ca07",
+      "bytes": 3408
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "4581046028852846330875a33fd85f841e20fd0db562e351e9cd481b640cd456",
+      "bytes": 18278528
+    },
+    "data/mmfit/baseline/results/w17_shoulder-raise/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "0292fa010f79e69a48d71bc7b031ff552179feb4cbe9d1787774b9522b6e543e",
+      "bytes": 944
+    },
+    "data/mmfit/baseline/results/w19_squat/dataset_ground_truth.json": {
+      "sha256": "b7983ea5093b22f61e3e67208ac88f34137fb6371437d5b7f8333896670fe478",
+      "bytes": 407
+    },
+    "data/mmfit/baseline/results/w19_squat/inference.log": {
+      "sha256": "304458dfde2bfa00095f1d78c4fce55f0f259168bd63b0cc0dae367021ea0fd7",
+      "bytes": 4127
+    },
+    "data/mmfit/baseline/results/w19_squat/pose/analysis.json": {
+      "sha256": "de346a85105a0fa278384a49ef0bc5b13bf35c556f0030cb0db405f812e2e814",
+      "bytes": 4240
+    },
+    "data/mmfit/baseline/results/w19_squat/pose/annotated.mp4": {
+      "sha256": "95e3ee117a8651bbb7dc5a371b53a88f2069a94bac1977cb1f9f2730d0be1e23",
+      "bytes": 3536552
+    },
+    "data/mmfit/baseline/results/w19_squat/pose/poses.jsonl": {
+      "sha256": "fca8e2c52852cb9fa9e94236157eb1f9dcafa0c26e20295c73cf33ceaa6ac3e6",
+      "bytes": 1078877
+    },
+    "data/mmfit/baseline/results/w19_squat/report.json": {
+      "sha256": "bfda8cb72c627aa7b71d37c846f265396aa7ee67176613be5f2e948ac946b3dd",
+      "bytes": 9677
+    },
+    "data/mmfit/baseline/results/w19_squat/streamvlm.json": {
+      "sha256": "6a85799f4588702b0fc78adfb000d03bffd694221c9511013755d3e4041d05be",
+      "bytes": 1204
+    },
+    "data/mmfit/baseline/results/w19_squat/upstream_work/9999.mp4": {
+      "sha256": "9576203a90aecf0a158f4bdbbfc183f2b41ea846f12981bb7d681999029d5395",
+      "bytes": 1009243
+    },
+    "data/mmfit/baseline/results/w19_squat/upstream_work/9999_timestamps.npy": {
+      "sha256": "4d25c5887d042712b7c878b505d90ee2d2fe8d5b64aa025daa08cb836f3497d3",
+      "bytes": 2504
+    },
+    "data/mmfit/baseline/results/w19_squat/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "d9a6eacf171b4672b45c431539997975d0b6b2a0d0f6488e41638c34d4660753",
+      "bytes": 13260928
+    },
+    "data/mmfit/baseline/results/w19_squat/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "b64f3bd852a9a838f0be48d997d54bb7f3b90d0605995f9056025ed36cec5f96",
+      "bytes": 720
+    },
+    "data/mmfit/baseline/summary.csv": {
+      "sha256": "69b798ca075f535f5614caaf8eaf3925575d1c27c74b317e793d7e246c0dc242",
+      "bytes": 635
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/extract.log": {
+      "sha256": "32db6c35ace6b8db9185a4d0004dc65ec764552cbf76362c81a574ea6066349f",
+      "bytes": 171
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/pose.log": {
+      "sha256": "89b46ab9d6a0bc60892add03cd860ee9d21098b6287a793d526a285ebe8a1d1a",
+      "bytes": 1145
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/pose/analysis.json": {
+      "sha256": "eaee467ee0bb193634ebe9b450e2a62bafe76176bda73285af8e779cba0b41ee",
+      "bytes": 2877
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/pose/annotated.mp4": {
+      "sha256": "50ed95fe39ff32b60c128e7ca3bb776ddde8f5b4bc264001cd24eec123353b8f",
+      "bytes": 24434584
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/pose/poses.jsonl": {
+      "sha256": "71ab8260ca7bb42569aed3c26e3751c4a14c7edbcf33b18148f4af65a7cd6834",
+      "bytes": 3270499
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/quality_manifest.json": {
+      "sha256": "8ddb4bd694d8e3ff30413c1ed62ed05e2815a5bca443fefb90d0494639d0b4b1",
+      "bytes": 1023
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/report.json": {
+      "sha256": "bd3990b9f4cacb1383d9508577ddacefe71230eb7964ca08234be92ad8871d11",
+      "bytes": 5275
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/source_quality_clip.mp4": {
+      "sha256": "c1d7ba3339e87e46a5ea99bf8354fe1b87681c4a97b784257a91b199d2dfb6af",
+      "bytes": 13067914
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/streamvlm.json": {
+      "sha256": "cc182df5102ecf361fb64b89062136344fe92cb7a9710ad5593a3e232837db88",
+      "bytes": 561
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/streamvlm.log": {
+      "sha256": "67066c78a532bc3f58053bbb0e594867d5f3b874271690e27fa47851c9a614ea",
+      "bytes": 933
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/upstream_work/9999.mp4": {
+      "sha256": "c1d7ba3339e87e46a5ea99bf8354fe1b87681c4a97b784257a91b199d2dfb6af",
+      "bytes": 13067914
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/upstream_work/9999_timestamps.npy": {
+      "sha256": "385fd63c4be50302ed6279527a7491d5b737eb6c1ef5f61ff059ed17b30ec1db",
+      "bytes": 5536
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "b5753c5cf45ae53529be6ecdfdfdaf2e27df593fe4978db53964613c9c4697d6",
+      "bytes": 16128128
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set01/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "81f7b42d29167b0840c39e40a01ac190a83cbd55a08f0b36d2fe460437d3acc1",
+      "bytes": 848
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/extract.log": {
+      "sha256": "c3a1225947c39beb0df98c668a508b09b6c1b6ebc2e085a3b6794579c3a81ad6",
+      "bytes": 171
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/pose.log": {
+      "sha256": "0981885698964e0f00dd5e91adc24b7e9f58edd0c3ef738c24a2796d88966f75",
+      "bytes": 1143
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/pose/analysis.json": {
+      "sha256": "a8370923e6073bea5a2d6e20f5322baa05285fe33f444e6a88d2a7d007591f14",
+      "bytes": 2579
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/pose/annotated.mp4": {
+      "sha256": "499f301d7440a0c255dde1dab3f24de29d66185bfba46b6e638a2990db93ddc1",
+      "bytes": 27421467
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/pose/poses.jsonl": {
+      "sha256": "6cdff8fd5539ee055affcb332a77cea918a1ce35c03adea42b4a03230fc581c7",
+      "bytes": 3762996
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/quality_manifest.json": {
+      "sha256": "bce7a158b9acf8d2392fb98ea70f3a385a4b55789a0467270518e6fdc6c21a44",
+      "bytes": 1025
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/report.json": {
+      "sha256": "cee31ef3759d03c21b9789b599b5057fb35a2d936e3f49227973fba7c5840b95",
+      "bytes": 5991
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/source_quality_clip.mp4": {
+      "sha256": "22840a8b7d6f34e99f0e5a8ffe9c26f1db8177a4a29b7d40591d6a7a09d90eed",
+      "bytes": 14584604
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/streamvlm.json": {
+      "sha256": "2e7aeddf85cbff25ea8cfcd2b6399350fa25e191292a4176549e2d30cd1b80f6",
+      "bytes": 1036
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/streamvlm.log": {
+      "sha256": "b82e93fc76ce57ed16cd0d1fbf6dfdb8166355b392d7441662ca88e9131a3858",
+      "bytes": 1088
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/upstream_work/9999.mp4": {
+      "sha256": "22840a8b7d6f34e99f0e5a8ffe9c26f1db8177a4a29b7d40591d6a7a09d90eed",
+      "bytes": 14584604
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/upstream_work/9999_timestamps.npy": {
+      "sha256": "f1f15c3b5ed69600b4a3ed95b3be52140303441f3ee147b57f05613badd47d98",
+      "bytes": 6328
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "46a28f479579258a8bcfe1c437043a7f3f9defaaea4484c824e216006665ceba",
+      "bytes": 18457728
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set02/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "d24277b2fb2a085f89f4661f794cdae633f2e1e9da3d4007196a71786531d4ff",
+      "bytes": 952
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/extract.log": {
+      "sha256": "00896f08014f3616495d0fb68a7cd42cd3593308bfca1735a26abe3b273b3bc4",
+      "bytes": 171
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/pose.log": {
+      "sha256": "8d59d2ab9473d38af1d4d584f2b13c356ac9e0f6eacefb9b082baa6106d09eec",
+      "bytes": 1145
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/pose/analysis.json": {
+      "sha256": "d2dd8c9346e1347f8f542bbe8071a54266daf087f8ba62d23a5087e6676f6faf",
+      "bytes": 3161
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/pose/annotated.mp4": {
+      "sha256": "9b5c50e0616a18960fdd86dc758d964658e5223e684e35da61e35ca84038640b",
+      "bytes": 29554677
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/pose/poses.jsonl": {
+      "sha256": "ea4440c955da510a64f197f0f6eb8f12270d879fe61759bde5c79cbba073aedb",
+      "bytes": 3976453
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/quality_manifest.json": {
+      "sha256": "ce4688e2bf4ed93c8d64cbddd9e22140d7299a6fcc8cb02f1190e5432799c23e",
+      "bytes": 1023
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/report.json": {
+      "sha256": "97b71bf2a7c79132b56a0ebf4f78bdfb97b25836d924875b155bb0c842c6b2be",
+      "bytes": 6025
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/source_quality_clip.mp4": {
+      "sha256": "1c1895cec6384ebd793880e71ef54daaa07f46f536d6b63d56340054fba29963",
+      "bytes": 15265821
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/streamvlm.json": {
+      "sha256": "370779b285dd592406bb3a64dd80e818a83281b72a9eecc46821f5aeaf681f27",
+      "bytes": 562
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/streamvlm.log": {
+      "sha256": "c68b5bfbedbdfc7291b39da33531bd04a7fe20f158859b33ed7fc583213f2eef",
+      "bytes": 934
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/upstream_work/9999.mp4": {
+      "sha256": "1c1895cec6384ebd793880e71ef54daaa07f46f536d6b63d56340054fba29963",
+      "bytes": 15265821
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/upstream_work/9999_timestamps.npy": {
+      "sha256": "8dc53bdafe751330a47c7d76a8466abf69a1065a4c3fb37c2d751e2e968a76b1",
+      "bytes": 6688
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "5e0dba4b9e755521ee16debe9d1fa68a447b9c19bf6aedd1a3067112d097f3e4",
+      "bytes": 19532928
+    },
+    "data/mmfit/maxquality/results/w16_bicep-curl_set03/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "93959070650584aafd076006013fe3459acc63c85c0f34dd2d2545e199955a3b",
+      "bytes": 1000
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/extract.log": {
+      "sha256": "98fe1c1e5605e53f7bb88d3fdf166a4eef79d1396c0b48d92065f6cfd70131f7",
+      "bytes": 171
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/pose.log": {
+      "sha256": "9de977fec87ac2dc036986456c173c3af33c666b2b2c20f11694eb1db41af0d8",
+      "bytes": 1147
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/pose/analysis.json": {
+      "sha256": "916cabdcf0ad436c5e867316a961008fe7954895dc826d43a1f87acbc2eda706",
+      "bytes": 1425
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/pose/annotated.mp4": {
+      "sha256": "7a83b4b2cbd107aa6659c87a7baf93a5a1cda902ba96bc501c932561fa547123",
+      "bytes": 21933969
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/pose/poses.jsonl": {
+      "sha256": "04dfea242634ad3a26be690cc3ce233023ad5307a54c7bd4cb73420ad720522e",
+      "bytes": 3721062
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/quality_manifest.json": {
+      "sha256": "503dd556b87ae485a5501f1d2a7914ee860fc1e07fc0a7d72d3c17e4ee81b906",
+      "bytes": 1045
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/report.json": {
+      "sha256": "a26ce0dbe0ee106f11aabd279f4e24f4face17bfe85826f423e3637b899b4e12",
+      "bytes": 5215
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/source_quality_clip.mp4": {
+      "sha256": "4b0b1a422a7cb1a5d806ce501c5307b15b8981e06dee97824dfdacedc94750e5",
+      "bytes": 16928460
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/streamvlm.json": {
+      "sha256": "d8aba7d267f7e2eb17a4aa0d1d88a03f300265a5015d253eaf0f14f031904336",
+      "bytes": 1641
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/streamvlm.log": {
+      "sha256": "42cbba96cce3d921cb9241f16bd7d989d2f12fc25e37fee0e2439f42d7d9ef64",
+      "bytes": 1265
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/upstream_work/9999.mp4": {
+      "sha256": "4b0b1a422a7cb1a5d806ce501c5307b15b8981e06dee97824dfdacedc94750e5",
+      "bytes": 16928460
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/upstream_work/9999_timestamps.npy": {
+      "sha256": "42462154b2337ec53e3c860236b5da721179233e66d831d241e32cf443b90a80",
+      "bytes": 6280
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "210a0499187013a0246ee68ae2791fc1aebaa872ff8ab464a81c0bac1cffb3ab",
+      "bytes": 18278528
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set01/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "0bbf94d8195a410514f74d5aa33442bf2e4f7f8e4cc3cc77a24dabb78b4d4e99",
+      "bytes": 944
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/extract.log": {
+      "sha256": "1c9a6489f4ec085835a1932f5472fd4181859ca3c6fc1c1ea3dcc7b14b160188",
+      "bytes": 171
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/pose.log": {
+      "sha256": "bfcaf9d041e4fef839944c8d83956cda7c3938a9b2e2a189d1d7accdcc47e012",
+      "bytes": 1147
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/pose/analysis.json": {
+      "sha256": "a624e16e63374f44a155440ba48ba521cb1361a71cec9b04ca6612f93ab441be",
+      "bytes": 2012
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/pose/annotated.mp4": {
+      "sha256": "7d5caf4454301889e91b3b741943e13b4f23a13ad7698d4886ddf5685865536b",
+      "bytes": 21166763
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/pose/poses.jsonl": {
+      "sha256": "9b77832eb9d5b13d481ead82c3f0af0786b481eaa09af7040b04831109d30085",
+      "bytes": 3469169
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/quality_manifest.json": {
+      "sha256": "40ded97a5be59a82f9770a5f65856f4a0a296f58fb32028434768a8cf4b69314",
+      "bytes": 1041
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/report.json": {
+      "sha256": "17a0358d4b6f03fed0d25658770795633d103ca4071c3eeb703d3ee43e909e5d",
+      "bytes": 5678
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/source_quality_clip.mp4": {
+      "sha256": "47b3a5207a4b741c98ccddb9d87c6a5de60cc6980305fc704b312eaa34d7f594",
+      "bytes": 17630080
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/streamvlm.json": {
+      "sha256": "b681f603bcb97657cd78e27b25cd7940ae27e21ced72fa3dce1e24d776dd30b5",
+      "bytes": 1366
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/streamvlm.log": {
+      "sha256": "f570030a11a452a216d848b593c006be7c76877827800fff96726ab867438e55",
+      "bytes": 1202
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/upstream_work/9999.mp4": {
+      "sha256": "47b3a5207a4b741c98ccddb9d87c6a5de60cc6980305fc704b312eaa34d7f594",
+      "bytes": 17630080
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/upstream_work/9999_timestamps.npy": {
+      "sha256": "57ed88426c721989edb1326bfc996796b3dcb26515f2ca3d19df6c12486ac6b4",
+      "bytes": 5864
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "cef33a92509febb4f18601f04185396792824a14bfb15ef2cbb9aae68f71a6f1",
+      "bytes": 17024128
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set02/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "4919c3d13eb774e29238444f9c9f018a8f79bb300329fe5ca80c9ec0e6c722f0",
+      "bytes": 888
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/extract.log": {
+      "sha256": "a77ec4c7517bf49a3626be5178b4c78cec319b3ba110767315734337cea705da",
+      "bytes": 171
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/pose.log": {
+      "sha256": "ceaa96bbb72b3632aaaad9afa799b7c612fb6d59197dbe7f2dd2f8cb78f889f2",
+      "bytes": 1149
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/pose/analysis.json": {
+      "sha256": "70182de10c5323e980256ee1a75403317116d1a4576e8e9317c027d3b1e87043",
+      "bytes": 3171
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/pose/annotated.mp4": {
+      "sha256": "76dabf2f2347576641ef0976eff9107000f2d0d26511a403843104824f0bbf44",
+      "bytes": 20755034
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/pose/poses.jsonl": {
+      "sha256": "8338293215c78f494e1bceb8e07192a11abab9f37c1e3962235a7a2f834c8d4e",
+      "bytes": 3366987
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/quality_manifest.json": {
+      "sha256": "9232c2d92d11024b0d4a7b61916751bdc8ac0c6451b82823bfe384d1a9291367",
+      "bytes": 1045
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/report.json": {
+      "sha256": "388c9ed145c44890e57c3041d876dc4301b86f2c4b0ce54f89a747121fc353fc",
+      "bytes": 7410
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/source_quality_clip.mp4": {
+      "sha256": "6ba8ccf1e320d5a6324f5aa250303cdf785224c10380823e3fbfe8fc96370294",
+      "bytes": 16618910
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/streamvlm.json": {
+      "sha256": "0acb62f4c5d814b00ffdf999bd2c28e1e0ecb78ee1ab008f127b36cd9d41f04c",
+      "bytes": 1222
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/streamvlm.log": {
+      "sha256": "1f00c911488ceb224642f52c88b772b76355590d4c3f4ea4121d3233acc3f75e",
+      "bytes": 1164
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/upstream_work/9999.mp4": {
+      "sha256": "6ba8ccf1e320d5a6324f5aa250303cdf785224c10380823e3fbfe8fc96370294",
+      "bytes": 16618910
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/upstream_work/9999_timestamps.npy": {
+      "sha256": "78642a74802c3e64bedf106b0722436afef4393fbdbe71337e75724d3bce1915",
+      "bytes": 5704
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "802ff44942c38397e01205c27ffb61007791728c34db6ed2279c9cdac5fd6385",
+      "bytes": 16665728
+    },
+    "data/mmfit/maxquality/results/w17_shoulder-raise_set03/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "187c6b353d3b482f7243f96512eb4ff94407f87393896f9279328f5d054fa0c0",
+      "bytes": 872
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/extract.log": {
+      "sha256": "6b51938c63aa328c5fb5286cd56a1009cc6b85d5ca57892e58508987c7def079",
+      "bytes": 171
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/pose.log": {
+      "sha256": "aab6e8c10d6a4e82cc899a4aa551533630faa83a02b78483bf4a305efeb56b09",
+      "bytes": 1139
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/pose/analysis.json": {
+      "sha256": "161471fa78e9d01466174cf285ea690ef5fcc1b0d3fe77398b4e0c0045b18f2b",
+      "bytes": 4318
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/pose/annotated.mp4": {
+      "sha256": "974f22574871253535c34d67593b29be1156cf89c9891bf8141fbc7ea78648ad",
+      "bytes": 13864387
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/pose/poses.jsonl": {
+      "sha256": "2ced0da3d292422497c6ffa4bfba461a5471dcafd1ac51925d0794d5d60e2e33",
+      "bytes": 2690625
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/quality_manifest.json": {
+      "sha256": "7d9a88caed12b3574f8d4e1bece04c6b1ebf6a27bb6253e4ee15c55173063ed3",
+      "bytes": 1006
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/report.json": {
+      "sha256": "1ae2e593eb5b67ee47a60f8eea2eca2aecb03fa28a409c0ff3447b6e444853b4",
+      "bytes": 9477
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/source_quality_clip.mp4": {
+      "sha256": "d1e7e95208d8a60bd4ea94981e9627a65964bbcaf90b48b4a16a9d0e277b6358",
+      "bytes": 9650306
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/streamvlm.json": {
+      "sha256": "a4adc58fbf17efdfea0cc74656dfa2bb77bc9b4adbaaa3b2e5034d56029bacbe",
+      "bytes": 1235
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/streamvlm.log": {
+      "sha256": "c3558e6267a420a4bf9b19fbc1d5a3d8939007e2033b8dda375c6ff6c9e5c1ef",
+      "bytes": 1080
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/upstream_work/9999.mp4": {
+      "sha256": "d1e7e95208d8a60bd4ea94981e9627a65964bbcaf90b48b4a16a9d0e277b6358",
+      "bytes": 9650306
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/upstream_work/9999_timestamps.npy": {
+      "sha256": "7a026596741d99331d995e0712ae198a69f1bca0753d9c37f8e763e4b5d90a2d",
+      "bytes": 4576
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "9da2be584c6f7d63ad3fa032e369d2186ae83acc70ad292b78c3c5d6721c4fc9",
+      "bytes": 13260928
+    },
+    "data/mmfit/maxquality/results/w19_squat_set01/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "ae00109ce7b4f1de24631b6742eb619f16da50d830f5465531ddb6f1cec4bbcc",
+      "bytes": 720
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/extract.log": {
+      "sha256": "53a303cfbfd2b59c08b1a4fb06d85fd2396edbc61bc44ac73d18913f0665f2bf",
+      "bytes": 171
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/pose.log": {
+      "sha256": "a5a5887ed231fa7c95901c99f35146875e3182f4cf825bf86fedfe686c396eb8",
+      "bytes": 1139
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/pose/analysis.json": {
+      "sha256": "d3559175019059afebfd2ce89ea3b7c67ca69a0f5f7a3123e382878b9712af18",
+      "bytes": 4305
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/pose/annotated.mp4": {
+      "sha256": "9169d7233228c6ea064156f0ee2917153ea107f0f454dfbfbacd3314427dd3dd",
+      "bytes": 13944422
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/pose/poses.jsonl": {
+      "sha256": "41541cb268cd9fb83faca622646b1cb529085568ca17d98d0e7555e1b2b5da59",
+      "bytes": 2642098
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/quality_manifest.json": {
+      "sha256": "a433a6a8659a96e69bdbb4db9b90594a94f54cda2fd83d587faa5a4c5f216b45",
+      "bytes": 1004
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/report.json": {
+      "sha256": "03a92465f472bd068956c99afb49906449a0e7b4535e088fbce659908ea894f7",
+      "bytes": 9791
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/source_quality_clip.mp4": {
+      "sha256": "7d73b9a37c4c0d9dd492c2f4398a59ee3737de1f08ce6bdc905df6724a150eca",
+      "bytes": 11072948
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/streamvlm.json": {
+      "sha256": "19ffce004fc0dde9bdac80a384d7e2570a6f956b9b5bfa2f19546cbc67edc2c6",
+      "bytes": 1398
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/streamvlm.log": {
+      "sha256": "39f5d600feb69617c2a99397b750baaca5eb8813f7a75bd06d1b3c8f5812e315",
+      "bytes": 1137
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/upstream_work/9999.mp4": {
+      "sha256": "7d73b9a37c4c0d9dd492c2f4398a59ee3737de1f08ce6bdc905df6724a150eca",
+      "bytes": 11072948
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/upstream_work/9999_timestamps.npy": {
+      "sha256": "dc46f77159cadeeb1c9941440437855c3bb4dfbefc1826fd542b7e5536ae292f",
+      "bytes": 4496
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "05870c46824ec91339ca490503ea90f46261fafb791eced881816f6802535032",
+      "bytes": 12902528
+    },
+    "data/mmfit/maxquality/results/w19_squat_set02/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "afc5bb3d66644f38b65d7d2fd9d3ca953955794cb7f10a8a86b1074cf13ff2e4",
+      "bytes": 704
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/extract.log": {
+      "sha256": "2c8649f4d6cf3ab39bfbb0e6fce77b55d2e1c52e22d09df818d2e5f4b857d0d5",
+      "bytes": 171
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/pose.log": {
+      "sha256": "20f74bb071b786e2436bd696069ca646b9ca7132a0048d568028ebb14a08fcc9",
+      "bytes": 1139
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/pose/analysis.json": {
+      "sha256": "1fc0b0f8d7912c846dc7b395a425366e449d07fae755598fac1464280115a6ee",
+      "bytes": 4306
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/pose/annotated.mp4": {
+      "sha256": "39310d4a7731efb20bf1f2fc3034c2d8edfe53da718f065ed26788dfa021207f",
+      "bytes": 13766256
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/pose/poses.jsonl": {
+      "sha256": "f2e465dc53028b98cc3bc85f8f4f864f5c503ee489fcfdca71105c1f560ea6a3",
+      "bytes": 2584675
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/quality_manifest.json": {
+      "sha256": "9754e11741219d6dac10ee3eeb534e9c2c813303dca2a35d1ffda418a824f91f",
+      "bytes": 1007
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/report.json": {
+      "sha256": "d4e684e57538ca07390311fddf5acb5fe185ca02872a449ee173e0790323d5e1",
+      "bytes": 9263
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/source_quality_clip.mp4": {
+      "sha256": "5cc7bf8f8f44bcd7c60e8ba76bff744d8f6f3e37e46d2c6066993e1c91d87024",
+      "bytes": 9086675
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/streamvlm.json": {
+      "sha256": "1cba2c65be103d9b440e8d1af55fed7e8c642e6f37b9df651df059bea6df54a6",
+      "bytes": 1145
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/streamvlm.log": {
+      "sha256": "96b91ac356384b7a4d93cb8f1add6c640956636d7251a4f8b733b2a68cbd36c2",
+      "bytes": 1096
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/upstream_work/9999.mp4": {
+      "sha256": "5cc7bf8f8f44bcd7c60e8ba76bff744d8f6f3e37e46d2c6066993e1c91d87024",
+      "bytes": 9086675
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/upstream_work/9999_timestamps.npy": {
+      "sha256": "68255daa21e6c0a5227dc3f2dd3337372859f8fef46eb8110e49e3cf86c11771",
+      "bytes": 4400
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "f25e3ad0c7fb8276caaaf371c129c847ca37ca651d7e09cefe285274df1876e6",
+      "bytes": 12723328
+    },
+    "data/mmfit/maxquality/results/w19_squat_set03/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "ef3c785e5f3f0aeb43129dba2d00733e5c066b89640db5a11462dd3744aa8b59",
+      "bytes": 696
+    },
+    "data/mmfit/maxquality/run.log": {
+      "sha256": "1d3ea52b5be998214fcb4c5cd0ca6fbce9a1d61bf1f77b653bfc1dd583c88be0",
+      "bytes": 29705
+    },
+    "data/mmfit/maxquality/run_retry.log": {
+      "sha256": "3b6002f12ddd051e4ecfdc4770146ff973f6775679f1712fcda91e7ab0fc49a1",
+      "bytes": 47353
+    },
+    "data/mmfit/maxquality/summary.csv": {
+      "sha256": "9e35154a528e1fc1c734632005f06d17f48a252149a1bc416d2e77e7bfb41a49",
+      "bytes": 1645
+    },
+    "data/mmfit/original_recordings/w16_rgb.mp4": {
+      "sha256": "4fcd63e9d4b0a0758841224b9c45391c4ba02d9093aafc65232ab67975191966",
+      "bytes": 693408886
+    },
+    "data/mmfit/original_recordings/w17_rgb.mp4": {
+      "sha256": "c874595e95bbaee1d29e011bd71513449eccd5b1f44a35118475a105d7f554b9",
+      "bytes": 742972491
+    },
+    "data/mmfit/original_recordings/w19_rgb.mp4": {
+      "sha256": "8f387910a830757ce91df0301ed4d8b607c589d355ba3158917185823635fd36",
+      "bytes": 415360385
+    },
+    "data/personal/IMG_2714.mov": {
+      "sha256": "a8d571cba472321b298aa94df98139c696d638904b1768ef694c1f8a4d044472",
+      "bytes": 141299144
+    },
+    "data/personal/results/convert.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/personal/results/extract.log": {
+      "sha256": "a722fc574959b528d707153a763d4e15c84a92f66b0ba5e0dd4aab56f794992b",
+      "bytes": 208
+    },
+    "data/personal/results/full_run.log": {
+      "sha256": "e3ba219dddb3709b42b638ad5ceb0521d18126e7b87d1126a5fe4cc06549be00",
+      "bytes": 3826
+    },
+    "data/personal/results/pose.log": {
+      "sha256": "8f3e8908c9627516f3f52f343f2172be6bdf7211a51906af1ebfce289e74349d",
+      "bytes": 1142
+    },
+    "data/personal/results/pose/analysis.json": {
+      "sha256": "66f3be02fb9990bc4c2466db22a09196040a24e2a8f3b2df600a04b568db8d2f",
+      "bytes": 4883
+    },
+    "data/personal/results/pose/annotated.mp4": {
+      "sha256": "31df4c734f50a4e5d17ecbd8df0c3001ed84db899c5d20daa3893f2c516b1b45",
+      "bytes": 174046174
+    },
+    "data/personal/results/pose/poses.jsonl": {
+      "sha256": "a5b9da3e6a1300667229ad8aa4db14b2d3053ae271b1c04374713e43b7852bfa",
+      "bytes": 5809458
+    },
+    "data/personal/results/report.json": {
+      "sha256": "258d08ea6f87269414722d0ee18e4fa0e667a79744bf64bedb97eb192ae18faa",
+      "bytes": 8029
+    },
+    "data/personal/results/source_quality_clip.mp4": {
+      "sha256": "e3b904157d6209b654a612a3c01215083a0cc5eb7a1631412d8f047a2c8def1b",
+      "bytes": 179868277
+    },
+    "data/personal/results/source_sha256.txt": {
+      "sha256": "6d390cc5dd9729c3aa205da0f8e55beb65c7404307456a5382f0965e1c267dc0",
+      "bytes": 110
+    },
+    "data/personal/results/streamvlm.json": {
+      "sha256": "18f8715830489f0013ad53ed6b8c14bd60eefc78105f5aa82eaa40851efbe021",
+      "bytes": 1003
+    },
+    "data/personal/results/streamvlm.log": {
+      "sha256": "42f17a9d787fceccc304eff1ea81bec39bd56e58f714b8f9aafd743b7c0c9c96",
+      "bytes": 1058
+    },
+    "data/personal/results/upstream_work/9999.mp4": {
+      "sha256": "e3b904157d6209b654a612a3c01215083a0cc5eb7a1631412d8f047a2c8def1b",
+      "bytes": 179868277
+    },
+    "data/personal/results/upstream_work/9999_timestamps.npy": {
+      "sha256": "a79c4380938279b237869347fc141f9aec2cd9d7f0525a8a0e70be6d1fb46786",
+      "bytes": 17960
+    },
+    "data/personal/results/upstream_work/efficientnet_features/9999_features.npy": {
+      "sha256": "4b462ca7acef5618eac5d90c3a9fab67e8dc2daf0d07aac0c11c60dad7f52f39",
+      "bytes": 53222528
+    },
+    "data/personal/results/upstream_work/efficientnet_features/9999_timestamps.npy": {
+      "sha256": "559c93cff56c823aa6311fa539d6d327f2312c6bf1380991e866da970210982e",
+      "bytes": 2504
+    },
+    "metadata/model_asset_paths.json": {
+      "sha256": "35ca944429e813209d22180906507225337e2e25af3e24acfee0b12991b115ee",
+      "bytes": 494
+    },
+    "README_FIRST.md": {
+      "sha256": "1905ecd7f727c5a57963db388a9577de50ffbeebc528a5154ff3e452a2228610",
+      "bytes": 1612
+    },
+    "backend/README_INTEGRATION.md": {
+      "sha256": "f5c09bbd41e6533c7f962f0973561c9519c454fcbcf175111d48ba59a62c9a69",
+      "bytes": 1696
+    },
+    "metadata/BUILD_DETAILS.json": {
+      "sha256": "130b7fa9bd0c5a2ab219a8fb3840020458b3dff3ce76d954dd08b0a8ca4ecf98",
+      "bytes": 1690
+    },
+    "presentation/KEY_FINDINGS.md": {
+      "sha256": "943c8ab2f8081143d32791408f163647c77dfc2220f2c70aee841aae086a527e",
+      "bytes": 2996
+    }
+  }
+}

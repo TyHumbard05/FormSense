@@ -1,0 +1,36 @@
+{
+  "model": "Qualcomm Stream-VLM (original checkpoint)",
+  "device": "cuda",
+  "exercise": "bicep curls",
+  "wholeSetSinglePass": true,
+  "visualFeatures": 103,
+  "visualFeaturesPerSecond": 4,
+  "maxFeedbackLength": 128,
+  "modelLoadSeconds": 35.08,
+  "inferenceSeconds": 5.47,
+  "peakCudaMemoryAllocatedGiB": 13.68,
+  "peakCudaMemoryReservedGiB": 13.84,
+  "promptType": "exercise name supplied; this is NOT blind exercise recognition",
+  "feedback": [
+    {
+      "timeSeconds": 6.5,
+      "text": "Come on! Let's get started!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 8.83,
+      "text": "That's not how you do bicep curls!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 12.75,
+      "text": "Try to use the preacher curls for this one instead.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    }
+  ],
+  "status": "complete",
+  "warning": "Generated coaching is unverified; may miss or invent form errors."
+}

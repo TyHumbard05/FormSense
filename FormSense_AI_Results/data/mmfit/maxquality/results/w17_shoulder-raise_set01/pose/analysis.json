@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0",
+  "exercise": "shoulder-raise",
+  "repCount": 0,
+  "framesProcessed": 769,
+  "framesWithUsablePose": 769,
+  "usablePoseFraction": 1.0,
+  "repetitions": [],
+  "events": [],
+  "lastResult": {
+    "schemaVersion": "1.0",
+    "timestampMillis": 25600,
+    "exercise": "shoulder-raise",
+    "phase": "Descending",
+    "repCount": 0,
+    "formScore": null,
+    "completedRepScore": null,
+    "kneeAngleDegrees": 104,
+    "hipAngleDegrees": 125,
+    "feedback": [],
+    "modelVersion": "formsense-ai-0.1.0-mediapipe-full-rules",
+    "detectionStatus": "ok",
+    "poseConfidence": 0.999,
+    "angles2d": {
+      "left": {
+        "knee": 115.77,
+        "hip": 135.76,
+        "elbow": 148.31,
+        "arm_elevation": 2.66
+      },
+      "right": {
+        "knee": 91.51,
+        "hip": 114.94,
+        "elbow": 174.17,
+        "arm_elevation": 21.62
+      }
+    },
+    "motionSignalAngleDegrees": 2.66,
+    "supportedErrorDetection": "reviewed_rules_only",
+    "formEvaluationValidated": false
+  },
+  "formScore": null,
+  "formEvaluationValidated": false,
+  "warning": "Rep counts/2D angles are experimental. No correctness or medical claim without reviewed labels.",
+  "videoName": "source_quality_clip.mp4",
+  "sampleFps": 30.0,
+  "framesDecoded": 769,
+  "durationSecondsAnalyzed": 25.633,
+  "poseFile": "poses.jsonl",
+  "annotatedVideoFile": "annotated.mp4",
+  "frameSampling": "ALL DECODED FRAMES"
+}

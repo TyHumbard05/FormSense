@@ -46,6 +46,7 @@ object DatabaseModule {
         FormSenseDatabase::class.java,
         "formsense.db",
     )
+        .addCallback(FormSenseDatabase.buildCallback())
         .fallbackToDestructiveMigration(true) // needs a migration function for updates
         .build()
 

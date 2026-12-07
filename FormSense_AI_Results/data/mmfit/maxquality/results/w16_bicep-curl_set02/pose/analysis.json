@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "1.0",
+  "exercise": "bicep-curl",
+  "repCount": 4,
+  "framesProcessed": 775,
+  "framesWithUsablePose": 775,
+  "usablePoseFraction": 1.0,
+  "repetitions": [
+    {
+      "repNumber": 1,
+      "endMillis": 4500,
+      "estimatedDurationMs": 1000,
+      "motionMinAngleDegrees": 3.46,
+      "motionMaxAngleDegrees": 156.77,
+      "feedback": []
+    },
+    {
+      "repNumber": 2,
+      "endMillis": 8833,
+      "estimatedDurationMs": 1133,
+      "motionMinAngleDegrees": 0.76,
+      "motionMaxAngleDegrees": 153.08,
+      "feedback": []
+    },
+    {
+      "repNumber": 3,
+      "endMillis": 14166,
+      "estimatedDurationMs": 1366,
+      "motionMinAngleDegrees": 3.5,
+      "motionMaxAngleDegrees": 151.19,
+      "feedback": []
+    },
+    {
+      "repNumber": 4,
+      "endMillis": 19233,
+      "estimatedDurationMs": 1300,
+      "motionMinAngleDegrees": 6.25,
+      "motionMaxAngleDegrees": 152.2,
+      "feedback": []
+    }
+  ],
+  "events": [
+    {
+      "timestampMillis": 4500,
+      "type": "rep_completed",
+      "repNumber": 1
+    },
+    {
+      "timestampMillis": 8833,
+      "type": "rep_completed",
+      "repNumber": 2
+    },
+    {
+      "timestampMillis": 14166,
+      "type": "rep_completed",
+      "repNumber": 3
+    },
+    {
+      "timestampMillis": 19233,
+      "type": "rep_completed",
+      "repNumber": 4
+    }
+  ],
+  "lastResult": {
+    "schemaVersion": "1.0",
+    "timestampMillis": 25800,
+    "exercise": "bicep-curl",
+    "phase": "Descending",
+    "repCount": 4,
+    "formScore": null,
+    "completedRepScore": null,
+    "kneeAngleDegrees": 172,
+    "hipAngleDegrees": 160,
+    "feedback": [],
+    "modelVersion": "formsense-ai-0.1.0-mediapipe-full-rules",
+    "detectionStatus": "ok",
+    "poseConfidence": 0.992,
+    "angles2d": {
+      "left": {
+        "knee": 173.47,
+        "hip": 176.32,
+        "elbow": 160.12,
+        "arm_elevation": 11.97
+      },
+      "right": {
+        "knee": 171.22,
+        "hip": 143.92,
+        "elbow": 168.42,
+        "arm_elevation": 39.71
+      }
+    },
+    "motionSignalAngleDegrees": 160.12,
+    "supportedErrorDetection": "reviewed_rules_only",
+    "formEvaluationValidated": false
+  },
+  "formScore": null,
+  "formEvaluationValidated": false,
+  "warning": "Rep counts/2D angles are experimental. No correctness or medical claim without reviewed labels.",
+  "videoName": "source_quality_clip.mp4",
+  "sampleFps": 30.0,
+  "framesDecoded": 775,
+  "durationSecondsAnalyzed": 25.833,
+  "poseFile": "poses.jsonl",
+  "annotatedVideoFile": "annotated.mp4",
+  "frameSampling": "ALL DECODED FRAMES"
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.1",
+  "exercise": "shoulder-raise",
+  "modelVersion": "MediaPipe Full + Qualcomm Stream-VLM (official weights)",
+  "repCount": 0,
+  "repetitions": [],
+  "jointMeasurements": {
+    "left": {
+      "knee": 123.31,
+      "hip": 141.67,
+      "elbow": 147.69,
+      "arm_elevation": 2.94
+    },
+    "right": {
+      "knee": 94.98,
+      "hip": 117.7,
+      "elbow": 178.24,
+      "arm_elevation": 23.76
+    }
+  },
+  "poseAnalysis": {
+    "schemaVersion": "1.0",
+    "exercise": "shoulder-raise",
+    "repCount": 0,
+    "framesProcessed": 307,
+    "framesWithUsablePose": 307,
+    "usablePoseFraction": 1.0,
+    "repetitions": [],
+    "events": [],
+    "lastResult": {
+      "schemaVersion": "1.0",
+      "timestampMillis": 25500,
+      "exercise": "shoulder-raise",
+      "phase": "Descending",
+      "repCount": 0,
+      "formScore": null,
+      "completedRepScore": null,
+      "kneeAngleDegrees": 109,
+      "hipAngleDegrees": 130,
+      "feedback": [],
+      "modelVersion": "formsense-ai-0.1.0-mediapipe-full-rules",
+      "detectionStatus": "ok",
+      "poseConfidence": 0.999,
+      "angles2d": {
+        "left": {
+          "knee": 123.31,
+          "hip": 141.67,
+          "elbow": 147.69,
+          "arm_elevation": 2.94
+        },
+        "right": {
+          "knee": 94.98,
+          "hip": 117.7,
+          "elbow": 178.24,
+          "arm_elevation": 23.76
+        }
+      },
+      "motionSignalAngleDegrees": 2.94,
+      "supportedErrorDetection": "reviewed_rules_only",
+      "formEvaluationValidated": false
+    },
+    "formScore": null,
+    "formEvaluationValidated": false,
+    "warning": "Rep counts/2D angles are experimental. No correctness or medical claim without reviewed labels.",
+    "videoName": "w17_shoulder-raise.mp4",
+    "sampleFps": 12.0,
+    "durationSecondsAnalyzed": 25.62,
+    "poseFile": "poses.jsonl",
+    "annotatedVideoFile": "annotated.mp4"
+  },
+  "qualcomm": {
+    "model": "Qualcomm Stream-VLM",
+    "device": "cuda",
+    "exercise": "shoulder raises",
+    "feedback": [
+      {
+        "timeSeconds": 4.5,
+        "text": "I'm right here, time to raise those.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 7.25,
+        "text": "I'm keeping my arms down, alright!",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 9.75,
+        "text": "You heard me, let's get to it.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 12.0,
+        "text": "I'll wait for you.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 15.75,
+        "text": "Yes, let's go!",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 17.92,
+        "text": "Come on, keep your arms straight and your elbows close together.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 20.25,
+        "text": "Don't give up!",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      },
+      {
+        "timeSeconds": 24.5,
+        "text": "Yep, that's it.",
+        "source": "qualcomm-streamvlm",
+        "reviewed": false
+      }
+    ],
+    "status": "complete",
+    "warning": "Generated coaching is unverified; may miss or invent form errors."
+  },
+  "coachingSuggestions": [
+    {
+      "timeSeconds": 4.5,
+      "text": "I'm right here, time to raise those.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 7.25,
+      "text": "I'm keeping my arms down, alright!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 9.75,
+      "text": "You heard me, let's get to it.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 12.0,
+      "text": "I'll wait for you.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 15.75,
+      "text": "Yes, let's go!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 17.92,
+      "text": "Come on, keep your arms straight and your elbows close together.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 20.25,
+      "text": "Don't give up!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 24.5,
+      "text": "Yep, that's it.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    }
+  ],
+  "formScore": null,
+  "verifiedFormMistakes": [],
+  "goodOrBadVerified": false,
+  "warnings": [
+    "Qualcomm feedback is a pretrained research-model proposal, NOT verified diagnosis.",
+    "Rep counting is experimental and MediaPipe 2D angles are viewpoint-dependent.",
+    "No automated score or validated form correctness labels are available."
+  ]
+}

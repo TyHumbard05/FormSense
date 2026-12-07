@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "timestampMillis": 1000,
+  "exercise": "squat",
+  "phase": "Ready",
+  "repCount": 0,
+  "formScore": null,
+  "completedRepScore": null,
+  "kneeAngleDegrees": null,
+  "hipAngleDegrees": null,
+  "feedback": [
+    {
+      "code": "camera_visibility",
+      "title": "Adjust camera",
+      "message": "Make sure your full body and moving joints are visible before continuing.",
+      "severity": "Coaching",
+      "source": "visibility_check"
+    }
+  ],
+  "modelVersion": "formsense-ai-0.1.0-mediapipe-full-rules",
+  "detectionStatus": "no_person",
+  "poseConfidence": 0.0,
+  "angles2d": {},
+  "motionSignalAngleDegrees": null,
+  "supportedErrorDetection": "reviewed_rules_only",
+  "formEvaluationValidated": false
+}

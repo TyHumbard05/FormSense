@@ -53,6 +53,11 @@ import androidx.compose.ui.unit.dp
 import com.formsense.app.data.model.ExerciseType
 import com.formsense.app.data.model.RecentSession
 import com.formsense.app.ui.components.RecentSessionCard
+import com.formsense.app.ui.results.AiCoachingReport
+import android.widget.VideoView
+import androidx.compose.material3.TextButton
+import java.io.File
+import androidx.compose.ui.viewinterop.AndroidView
 import com.formsense.app.ui.components.SectionHeader
 import com.formsense.app.ui.theme.FormSenseTheme
 import com.formsense.app.ui.theme.FormBlue
@@ -84,6 +89,8 @@ fun ResultsScreen(
         ResultMessage("This session could not be found.", modifier)
         return
     }
+
+    var selectedHighlight by remember { mutableStateOf<AiCoachingReport?>(null) }
 
     Scaffold(modifier = modifier.fillMaxSize()) { innerPadding ->
         LazyColumn(
@@ -127,15 +134,49 @@ fun ResultsScreen(
                     )
                 }
             }
-            item { SummaryGrid(session) }
+            item {
+                SummaryGrid(session) { timeSec, note ->
+                    selectedHighlight = AiCoachingReport(timeSeconds = timeSec, text = note)
+                }
+            }
             item { ScoreTrendCard(session.repScores) }
             item {
-                SectionHeader(title = "Timestamped Highlights")
+                SectionHeader(title = "AI Video Timestamps & Coaching")
                 Spacer(Modifier.height(6.dp))
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    HighlightRow(time = "00:12", note = "Good depth - Hip alignment target reached", positive = true)
-                    HighlightRow(time = "00:23", note = "Improvement cue - Knees caved slightly inward", positive = false)
-                    HighlightRow(time = "00:38", note = "Optimal tempo & vertical back posture", positive = true)
+                    if (state.aiCoaching.isEmpty()) {
+                        HighlightRow(time = "00:00", note = "Analyzed via MediaPipe & Stream-VLM AI", positive = true) {}
+                    } else {
+                        state.aiCoaching.forEach { coaching ->
+                            val mins = (coaching.timeSeconds / 60).toInt()
+                            val secs = (coaching.timeSeconds % 60).toInt()
+                            val timeStr = "%02d:%02d".format(mins, secs)
+                            HighlightRow(time = timeStr, note = coaching.text, positive = true) {
+                                selectedHighlight = coaching
+                            }
+                        }
+                    }
+                }
+            }
+            if (state.aiRepetitions.isNotEmpty()) {
+                item {
+                    SectionHeader(title = "Repetition Breakdown & Angles")
+                    Spacer(Modifier.height(6.dp))
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        state.aiRepetitions.forEach { rep ->
+                            val sec = rep.endMillis / 1000.0
+                            HighlightRow(
+                                time = "Rep ${rep.repNumber} (%.1fs)".format(sec),
+                                note = "Duration: ${rep.durationMs}ms | Angle Range: %.1f° - %.1f°".format(rep.minAngle, rep.maxAngle),
+                                positive = true,
+                            ) {
+                                selectedHighlight = AiCoachingReport(
+                                    timeSeconds = rep.endMillis / 1000.0,
+                                    text = "Repetition ${rep.repNumber} — Duration: ${rep.durationMs}ms, Min Angle: %.1f°, Max Angle: %.1f°".format(rep.minAngle, rep.maxAngle),
+                                )
+                            }
+                        }
+                    }
                 }
             }
             item {
@@ -211,6 +252,74 @@ fun ResultsScreen(
             },
         )
     }
+
+    selectedHighlight?.let { coaching ->
+        AlertDialog(
+            onDismissRequest = { selectedHighlight = null },
+            title = { Text("Timestamp: %.1fs".format(coaching.timeSeconds)) },
+            text = {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(200.dp)
+                            .background(Color.Black),
+                    ) {
+                        AndroidView(
+                            factory = { ctx ->
+                                VideoView(ctx).apply {
+                                    val file = runCatching {
+                                        val fileName = when (session.exercise) {
+                                            ExerciseType.Squat -> "videos/Squat_Video.mp4"
+                                            ExerciseType.BicepCurl -> "videos/bicep_curl.mp4"
+                                            ExerciseType.ShoulderRaise -> "videos/shoulder_raise.mp4"
+                                        }
+                                        val ext = "mp4"
+                                        val outFile = File(ctx.cacheDir, "${session.exercise.routeName}_reference.$ext")
+                                        if (outFile.exists()) {
+                                            outFile.delete()
+                                        }
+                                        ctx.assets.open(fileName).use { input ->
+                                            outFile.outputStream().use { output ->
+                                                input.copyTo(output)
+                                            }
+                                        }
+                                        outFile
+                                    }.getOrNull()
+
+                                    if (file != null) {
+                                        setVideoPath(file.absolutePath)
+                                        setOnPreparedListener { mp ->
+                                            mp.seekTo((coaching.timeSeconds * 1000).toInt())
+                                            mp.start()
+                                        }
+                                    }
+                                }
+                            },
+                            modifier = Modifier.fillMaxSize(),
+                        )
+                    }
+                    Text(
+                        text = coaching.text,
+                        style = MaterialTheme.typography.bodyLarge,
+                        fontWeight = FontWeight.Medium,
+                        textAlign = TextAlign.Center,
+                    )
+                }
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = { selectedHighlight = null },
+                ) {
+                    Text("Close")
+                }
+            },
+        )
+    }
 }
 
 @Composable
@@ -228,7 +337,7 @@ private fun ResultMessage(
 }
 
 @Composable
-private fun SummaryGrid(session: RecentSession) {
+private fun SummaryGrid(session: RecentSession, onStatClick: (Double, String) -> Unit) {
     val goodFormReps = session.repScores.count { it >= 80 }
     val needsImprovement = (session.completedReps - goodFormReps).coerceAtLeast(0)
     Surface(
@@ -244,6 +353,7 @@ private fun SummaryGrid(session: RecentSession) {
                     Icons.Rounded.Refresh,
                     FormBlue,
                     Modifier.weight(1f),
+                    onClick = { onStatClick(0.0, "Total Completed Repetitions: ${session.completedReps} (Target: ${session.targetReps})") },
                 )
                 SummaryStat(
                     goodFormReps.toString(),
@@ -251,6 +361,7 @@ private fun SummaryGrid(session: RecentSession) {
                     Icons.Rounded.CheckCircle,
                     Success,
                     Modifier.weight(1f),
+                    onClick = { onStatClick(1.0, "Good-Form Reps (Score >= 80%): $goodFormReps") },
                 )
             }
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -260,6 +371,7 @@ private fun SummaryGrid(session: RecentSession) {
                     Icons.Rounded.Error,
                     Warning,
                     Modifier.weight(1f),
+                    onClick = { onStatClick(2.0, "Reps Needing Form Improvement: $needsImprovement") },
                 )
                 SummaryStat(
                     "${session.averageScore}%",
@@ -267,6 +379,7 @@ private fun SummaryGrid(session: RecentSession) {
                     Icons.Rounded.Star,
                     Warning,
                     Modifier.weight(1f),
+                    onClick = { onStatClick(3.0, "Overall Average Form Score: ${session.averageScore}%") },
                 )
             }
         }
@@ -280,26 +393,33 @@ private fun SummaryStat(
     icon: ImageVector,
     tint: Color,
     modifier: Modifier = Modifier,
+    onClick: () -> Unit = {},
 ) {
-    Row(modifier = modifier, verticalAlignment = Alignment.CenterVertically) {
-        Box(
-            modifier = Modifier.size(42.dp).background(tint.copy(alpha = 0.12f), CircleShape),
-            contentAlignment = Alignment.Center,
-        ) {
-            Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(23.dp))
-        }
-        Spacer(Modifier.width(10.dp))
-        Column {
-            Text(
-                text = value,
-                style = MaterialTheme.typography.headlineMedium,
-                fontWeight = FontWeight.ExtraBold,
-            )
-            Text(
-                text = label,
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
+    Surface(
+        onClick = onClick,
+        shape = MaterialTheme.shapes.small,
+        color = Color.Transparent,
+    ) {
+        Row(modifier = modifier.padding(4.dp), verticalAlignment = Alignment.CenterVertically) {
+            Box(
+                modifier = Modifier.size(42.dp).background(tint.copy(alpha = 0.12f), CircleShape),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(23.dp))
+            }
+            Spacer(Modifier.width(10.dp))
+            Column {
+                Text(
+                    text = value,
+                    style = MaterialTheme.typography.headlineMedium,
+                    fontWeight = FontWeight.ExtraBold,
+                )
+                Text(
+                    text = label,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
         }
     }
 }
@@ -414,11 +534,13 @@ private fun HighlightRow(
     time: String,
     note: String,
     positive: Boolean,
+    onClick: () -> Unit,
 ) {
     Surface(
         shape = MaterialTheme.shapes.medium,
         color = MaterialTheme.colorScheme.surface,
         border = BorderStroke(1.dp, SurfaceBorder),
+        onClick = onClick,
     ) {
         Row(
             modifier = Modifier.fillMaxWidth().padding(12.dp),

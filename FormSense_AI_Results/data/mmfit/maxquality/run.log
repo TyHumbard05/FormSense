@@ -1,0 +1,283 @@
+CHECKING EXISTING VIDEO: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w19_rgb.mp4
+ VERIFIED MD5: w19_rgb.mp4
+CHECKING EXISTING VIDEO: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w16_rgb.mp4
+ VERIFIED MD5: w16_rgb.mp4
+CHECKING EXISTING VIDEO: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w17_rgb.mp4
+ VERIFIED MD5: w17_rgb.mp4
+Reading MM-Fit labels via HTTP Range (without downloading 3.6GB sensor ZIP)...
+== w19: 3 full labeled squat sets ==
+
+### w19 squat: 10 annotated reps, 18.5s, source offset 32.8s ###
++ ffmpeg -nostdin -hide_banner -loglevel error -y -ss 32.80000 -i /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w19_rgb.mp4 -t 18.53333 -map 0:v:0 -an -sn -dn -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/source_quality_clip.pending.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '556'}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/mediapipe_maxquality.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/source_quality_clip.mp4 --exercise squat --out /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/pose
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605385.679995   80446 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796605385.854528   80468 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796605385.895910   80452 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605385.913862   80461 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605385.997538   80467 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "squat",
+  "repCount": 10,
+  "framesProcessed": 556,
+  "framesDecoded": 556,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 1.0,
+  "formScore": null
+}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/upstream_work/9999.mp4 frames=556 fps=30.000 duration=18.5s
+FAILED /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01 ModuleNotFoundError("No module named 'numpy'")
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+
+### w19 squat: 10 annotated reps, 18.2s, source offset 81.3s ###
++ ffmpeg -nostdin -hide_banner -loglevel error -y -ss 81.30000 -i /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w19_rgb.mp4 -t 18.20000 -map 0:v:0 -an -sn -dn -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/source_quality_clip.pending.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '546'}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/mediapipe_maxquality.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/source_quality_clip.mp4 --exercise squat --out /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/pose
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605414.447218   80772 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796605414.615348   80794 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796605414.656354   80775 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605414.676351   80786 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605414.726361   80776 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "squat",
+  "repCount": 10,
+  "framesProcessed": 546,
+  "framesDecoded": 546,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 1.0,
+  "formScore": null
+}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/upstream_work/9999.mp4 frames=546 fps=30.000 duration=18.2s
+FAILED /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02 ModuleNotFoundError("No module named 'numpy'")
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+
+### w19 squat: 10 annotated reps, 17.8s, source offset 128.0s ###
++ ffmpeg -nostdin -hide_banner -loglevel error -y -ss 127.96667 -i /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w19_rgb.mp4 -t 17.80000 -map 0:v:0 -an -sn -dn -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/source_quality_clip.pending.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '534'}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/mediapipe_maxquality.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/source_quality_clip.mp4 --exercise squat --out /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/pose
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605442.114937   81063 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796605442.225605   81085 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796605442.267845   81068 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605442.285069   81078 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605442.332527   81078 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "squat",
+  "repCount": 10,
+  "framesProcessed": 534,
+  "framesDecoded": 534,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 1.0,
+  "formScore": null
+}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/upstream_work/9999.mp4 frames=534 fps=30.000 duration=17.8s
+FAILED /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03 ModuleNotFoundError("No module named 'numpy'")
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+== w16: 3 full labeled bicep-curl sets ==
+
+### w16 bicep-curl: 10 annotated reps, 22.5s, source offset 2025.8s ###
++ ffmpeg -nostdin -hide_banner -loglevel error -y -ss 2025.80000 -i /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w16_rgb.mp4 -t 22.53333 -map 0:v:0 -an -sn -dn -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/source_quality_clip.pending.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '676'}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/mediapipe_maxquality.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/source_quality_clip.mp4 --exercise bicep-curl --out /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/pose
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605471.601055   81388 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796605471.783489   81410 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796605471.824841   81394 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605471.844205   81404 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605471.891959   81390 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "bicep-curl",
+  "repCount": 5,
+  "framesProcessed": 676,
+  "framesDecoded": 676,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 0.997,
+  "formScore": null
+}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/upstream_work/9999.mp4 frames=676 fps=30.000 duration=22.5s
+FAILED /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01 ModuleNotFoundError("No module named 'numpy'")
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=5 feedback= VRAM=
+
+### w16 bicep-curl: 10 annotated reps, 25.8s, source offset 2113.0s ###
++ ffmpeg -nostdin -hide_banner -loglevel error -y -ss 2113.03333 -i /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w16_rgb.mp4 -t 25.83333 -map 0:v:0 -an -sn -dn -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/source_quality_clip.pending.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '775'}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/mediapipe_maxquality.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/source_quality_clip.mp4 --exercise bicep-curl --out /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/pose
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605507.599815   81684 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796605507.723448   81706 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796605507.764085   81687 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605507.782511   81698 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605507.832043   81688 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "bicep-curl",
+  "repCount": 4,
+  "framesProcessed": 775,
+  "framesDecoded": 775,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 1.0,
+  "formScore": null
+}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/upstream_work/9999.mp4 frames=775 fps=30.000 duration=25.8s
+FAILED /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02 ModuleNotFoundError("No module named 'numpy'")
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=5 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=4 feedback= VRAM=
+
+### w16 bicep-curl: 10 annotated reps, 27.3s, source offset 2200.1s ###
++ ffmpeg -nostdin -hide_banner -loglevel error -y -ss 2200.10000 -i /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w16_rgb.mp4 -t 27.33333 -map 0:v:0 -an -sn -dn -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/source_quality_clip.pending.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '820'}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/mediapipe_maxquality.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/source_quality_clip.mp4 --exercise bicep-curl --out /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/pose
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605548.359258   81947 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796605548.466290   81969 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796605548.508137   81954 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605548.527104   81962 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605548.574967   81953 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "bicep-curl",
+  "repCount": 6,
+  "framesProcessed": 820,
+  "framesDecoded": 820,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 0.999,
+  "formScore": null
+}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/upstream_work/9999.mp4 frames=820 fps=30.000 duration=27.3s
+FAILED /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03 ModuleNotFoundError("No module named 'numpy'")
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=5 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=4 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=6 feedback= VRAM=
+== w17: 3 full labeled shoulder-raise sets ==
+
+### w17 shoulder-raise: 10 annotated reps, 25.6s, source offset 1712.2s ###
++ ffmpeg -nostdin -hide_banner -loglevel error -y -ss 1712.16667 -i /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w17_rgb.mp4 -t 25.63333 -map 0:v:0 -an -sn -dn -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/source_quality_clip.pending.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '769'}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/mediapipe_maxquality.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/source_quality_clip.mp4 --exercise shoulder-raise --out /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/pose
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605590.887432   82300 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796605590.993173   82322 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796605591.034774   82303 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605591.053251   82315 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605591.100296   82305 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "shoulder-raise",
+  "repCount": 0,
+  "framesProcessed": 769,
+  "framesDecoded": 769,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 1.0,
+  "formScore": null
+}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/upstream_work/9999.mp4 frames=769 fps=30.000 duration=25.6s
+FAILED /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01 ModuleNotFoundError("No module named 'numpy'")
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=5 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=4 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=6 feedback= VRAM=
+ w17/shoulder-raise: failed; labels=10 MediaPipe=0 feedback= VRAM=
+
+### w17 shoulder-raise: 10 annotated reps, 23.9s, source offset 1784.9s ###
++ ffmpeg -nostdin -hide_banner -loglevel error -y -ss 1784.90000 -i /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w17_rgb.mp4 -t 23.90000 -map 0:v:0 -an -sn -dn -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/source_quality_clip.pending.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '717'}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/mediapipe_maxquality.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/source_quality_clip.mp4 --exercise shoulder-raise --out /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/pose
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605630.861821   82628 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796605630.968680   82650 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796605631.011012   82631 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605631.029197   82643 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605631.077179   82635 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "shoulder-raise",
+  "repCount": 2,
+  "framesProcessed": 717,
+  "framesDecoded": 717,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 1.0,
+  "formScore": null
+}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/upstream_work/9999.mp4 frames=717 fps=30.000 duration=23.9s
+FAILED /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02 ModuleNotFoundError("No module named 'numpy'")
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=5 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=4 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=6 feedback= VRAM=
+ w17/shoulder-raise: failed; labels=10 MediaPipe=0 feedback= VRAM=
+ w17/shoulder-raise: failed; labels=10 MediaPipe=2 feedback= VRAM=
+
+### w17 shoulder-raise: 10 annotated reps, 23.2s, source offset 1883.1s ###
++ ffmpeg -nostdin -hide_banner -loglevel error -y -ss 1883.13333 -i /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w17_rgb.mp4 -t 23.23333 -map 0:v:0 -an -sn -dn -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/source_quality_clip.pending.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '697'}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/mediapipe_maxquality.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/source_quality_clip.mp4 --exercise shoulder-raise --out /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/pose
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796605668.281103   83107 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796605668.397485   83129 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796605668.441988   83114 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605668.461070   83124 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796605668.509081   83112 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "shoulder-raise",
+  "repCount": 6,
+  "framesProcessed": 697,
+  "framesDecoded": 697,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 0.999,
+  "formScore": null
+}
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/upstream_work/9999.mp4 frames=697 fps=30.000 duration=23.2s
+FAILED /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03 ModuleNotFoundError("No module named 'numpy'")
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w19/squat: failed; labels=10 MediaPipe=10 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=5 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=4 feedback= VRAM=
+ w16/bicep-curl: failed; labels=10 MediaPipe=6 feedback= VRAM=
+ w17/shoulder-raise: failed; labels=10 MediaPipe=0 feedback= VRAM=
+ w17/shoulder-raise: failed; labels=10 MediaPipe=2 feedback= VRAM=
+ w17/shoulder-raise: failed; labels=10 MediaPipe=6 feedback= VRAM=
+
+FINAL CSV: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+Some full-quality cases failed. See per-set logs; no context was silently reduced.

@@ -1,0 +1,15 @@
+{
+  "model": "Qualcomm Stream-VLM",
+  "device": "cuda",
+  "exercise": "bicep curls",
+  "feedback": [
+    {
+      "timeSeconds": 25.75,
+      "text": "Come on! Let's do some bicep curls!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    }
+  ],
+  "status": "complete",
+  "warning": "Generated coaching is unverified; may miss or invent form errors."
+}

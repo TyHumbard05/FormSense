@@ -1,0 +1,4 @@
+video,exercise,activity_label,labelled_reps,clip_duration_sec,status,predicted_reps,absolute_rep_error,qualcomm_feedback_count,result_directory,error
+w19,squat,squats,10,18.533,complete_cached,10,0,6,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/results/w19_squat,
+w16,bicep-curl,bicep_curls,10,27.333,complete_cached,5,5,1,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/results/w16_bicep-curl,
+w17,shoulder-raise,lateral_shoulder_raises,10,25.633,complete_cached,0,10,8,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/results/w17_shoulder-raise,

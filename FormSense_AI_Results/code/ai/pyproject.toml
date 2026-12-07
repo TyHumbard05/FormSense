@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "formsense-ai"
+version = "0.1.0"
+description = "Independent, backend-facing exercise analysis engine for FormSense"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<3",
+  "opencv-python-headless>=4.9,<5",
+  "mediapipe>=0.10.20,<0.11",
+  "fastapi>=0.110,<1",
+  "uvicorn>=0.29,<1",
+  "python-multipart>=0.0.9",
+  "huggingface-hub>=0.23,<2",
+]
+
+[project.optional-dependencies]
+train = ["torch>=2.2", "scikit-learn>=1.4"]
+llm = ["torch>=2.2", "transformers>=4.48,<6", "accelerate>=1.0", "safetensors>=0.4"]
+test = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+formsense-ai = "formsense_ai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["formsense_ai*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

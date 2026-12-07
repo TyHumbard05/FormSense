@@ -57,7 +57,6 @@ class SessionViewModel @Inject constructor(
     private val sessionRepository: SessionRepository,
     settingsRepository: SettingsRepository,
     private val postureAnalyzer: PostureAnalyzer,
-    private val webSocketClient: WebSocketClient,
 ) : ViewModel() {
     private val exercise = ExerciseType.fromRoute(savedStateHandle["exercise"])
     private val startedAtMillis = System.currentTimeMillis()
@@ -65,7 +64,7 @@ class SessionViewModel @Inject constructor(
     private var modelVersion = "unknown"
     private var lastCameraFrameSentAt = 0L
 
-    private val _uiState = MutableStateFlow(SessionUiState(exercise = exercise))
+    private val _uiState = MutableStateFlow(SessionUiState(exercise = exercise, isWebSocketConnected = true))
     val uiState = _uiState.asStateFlow()
 
     private val _events = Channel<SessionEvent>(Channel.BUFFERED)
@@ -74,26 +73,6 @@ class SessionViewModel @Inject constructor(
     private var analyzerJob: Job? = null
 
     init {
-        // Connect to the Java WebSocket backend when the session starts.
-        Log.d("SessionViewModel", "Connecting to Java camera socket")
-        webSocketClient.connect()
-
-        viewModelScope.launch {
-            webSocketClient.isConnected.collect { connected ->
-                _uiState.update { it.copy(isWebSocketConnected = connected) }
-                if (connected) {
-                    webSocketClient.sendMessage("""{"type":"session_start","exercise":"${exercise.name}","targetReps":${_uiState.value.targetReps}}""")
-                }
-            }
-        }
-
-        viewModelScope.launch {
-            webSocketClient.messages.collect { message ->
-                Log.d("SessionViewModel", "Socket message from server: $message")
-                _uiState.update { it.copy(lastBackendMessage = message) }
-            }
-        }
-
         startAnalyzer()
         viewModelScope.launch {
             while (true) {
@@ -120,8 +99,6 @@ class SessionViewModel @Inject constructor(
     fun finishSession() {
         if (_uiState.value.isSaving) return
 
-        webSocketClient.sendMessage("""{"type":"session_end","exercise":"${exercise.name}","reps":${_uiState.value.repCount}}""")
-        webSocketClient.disconnect()
         _uiState.update { it.copy(isSaving = true, errorMessage = null) }
         viewModelScope.launch {
             analyzerJob?.cancel()
@@ -150,21 +127,6 @@ class SessionViewModel @Inject constructor(
     }
 
     fun submitCameraFrame(frame: ImageProxy) {
-        // Encode before handing the ImageProxy to the analyzer, which owns/closes it.
-        // Limit network traffic to five JPEG frames per second.
-        val now = SystemClock.elapsedRealtime()
-        if (webSocketClient.isConnected.value && now - lastCameraFrameSentAt >= CAMERA_SEND_INTERVAL_MS) {
-            lastCameraFrameSentAt = now
-            runCatching { CameraFrameEncoder.toJpeg(frame) }
-                .onSuccess { jpeg ->
-                    if (jpeg != null) {
-                        val metadata = """{"type":"camera_frame_metadata","timestampNanos":${frame.imageInfo.timestamp},"rotationDegrees":${frame.imageInfo.rotationDegrees},"width":${frame.width},"height":${frame.height}}"""
-                        webSocketClient.sendMessage(metadata)
-                        webSocketClient.sendCameraFrame(jpeg)
-                    }
-                }
-                .onFailure { error -> Log.w("SessionViewModel", "Camera JPEG encoding failed: ${error.message}") }
-        }
         postureAnalyzer.submitFrame(frame)
     }
 
@@ -176,7 +138,6 @@ class SessionViewModel @Inject constructor(
 
     override fun onCleared() {
         super.onCleared()
-        webSocketClient.disconnect()
     }
 
     private fun startAnalyzer() {

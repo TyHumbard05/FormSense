@@ -1,0 +1,68 @@
+
+=== YOUR VIDEO ===
+codec_name=hevc
+width=1920
+height=1080
+avg_frame_rate=668700/22291
+nb_frames=2229
+duration=74.301700
+a8d571cba472321b298aa94df98139c696d638904b1768ef694c1f8a4d044472  /home/aiforthepeople/Downloads/IMG_2714.mov
+
+=== CONVERT MOV WITHOUT RESOLUTION/FPS REDUCTION ===
+
+=== MEDIAPIPE: EVERY DECODED FRAME ===
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796607585.523051   93974 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1796607585.624703   93996 gl_context.cc:385] GL version: 3.2 (OpenGL ES 3.2 NVIDIA 580.173.02), renderer: NVIDIA GeForce RTX 3090/PCIe/SSE2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1796607585.664774   93977 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796607585.683058   93991 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796607586.132459   93980 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+{
+  "exercise": "squat",
+  "repCount": 2,
+  "framesProcessed": 2229,
+  "framesDecoded": 2229,
+  "sampleFps": 30.0,
+  "usablePoseFraction": 0.435,
+  "formScore": null
+}
+
+=== PREPARE VIDEO FOR OFFICIAL QUALCOMM FEATURE EXTRACTOR ===
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/personal_squat/IMG_2714/upstream_work/9999.mp4 frames=2229 fps=30.000 duration=74.3s
+Qualcomm timestamps valid: 2229 frames, 74.27 seconds
+
+=== OFFICIAL EFFICIENTNET-3D FEATURE EXTRACTION ===
+  0%|          | 0/1 [00:00<?, ?it/s]Deleting; file already exists - 9999
+100%|██████████| 1/1 [00:07<00:00,  7.05s/it]100%|██████████| 1/1 [00:07<00:00,  7.05s/it]
+FEATURES VERIFIED: (297, 1280, 7, 5) timestamps: (297,)
+
+=== FULL-VIDEO STREAM-VLM ON RTX 3090, NO CHUNKS ===
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.99it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.84it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 297 visual features in ONE pass; length=74.00s; max feedback tokens=128
+Peak GPU memory: allocated=13.95 GiB, reserved=15.07 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 3 feedback events
+  @    4.75s Let's squat!
+  @    7.33s Yes, that's it. Keep it coming.
+  @   12.08s We can always come back to these later.
+
+=== MERGE REPORT ===
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/personal_squat/IMG_2714/report.json 
+feedback events: 3
+
+======= FINAL PERSONAL SQUAT RESULT =======
+MediaPipe repetitions: 2
+Usable pose fraction: 0.435
+Qualcomm feedback count: 3
+Peak GPU reserved GiB: 15.07
+   4.75s | Let's squat!
+   7.33s | Yes, that's it. Keep it coming.
+  12.08s | We can always come back to these later.
+
+Combined report: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/personal_squat/IMG_2714/report.json
+Annotated video: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/personal_squat/IMG_2714/pose/annotated.mp4

@@ -1,0 +1,2 @@
+{"pose_file":"output/video_001/poses.jsonl","exercise":"squat","subject_id":"participant_001","reviewed_by":"qualified_reviewer","labels":{"shallow_depth":1,"asymmetric_movement":0}}
+{"pose_file":"output/video_002/poses.jsonl","exercise":"squat","subject_id":"participant_002","reviewed_by":"qualified_reviewer","labels":{"shallow_depth":0,"asymmetric_movement":1}}

@@ -1,0 +1,4 @@
+exercise,code,title,signal,threshold,message,approved,reviewer
+squat,review_depth,Depth variation,min_motion_angle_gt,130,This repetition shows less knee bending than the reviewed target for this camera position.,no,
+bicep-curl,review_curl,Elbow range,min_motion_angle_gt,115,Try to maintain a consistent comfortable elbow range.,no,
+shoulder-raise,review_raise,Shoulder range,max_motion_angle_lt,55,Consider reviewing your comfortable arm-raising range.,no,

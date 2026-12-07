@@ -1,0 +1,14 @@
+{
+  "start_frame": 66033,
+  "end_frame": 66793,
+  "gt_reps": 10,
+  "activity": "bicep_curls",
+  "start_seconds": 2200.1,
+  "duration_seconds": 27.333,
+  "full_set_in_clip": true,
+  "dataset": "MM-Fit",
+  "dataset_record": "https://zenodo.org/records/7672767",
+  "video_id": "w16",
+  "exercise": "bicep-curl",
+  "warning": "Ground-truth reps apply only to the full set; frame timing is approximate and must be reviewed."
+}

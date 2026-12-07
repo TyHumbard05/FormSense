@@ -1,0 +1,370 @@
+CHECKING EXISTING VIDEO: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w19_rgb.mp4
+ VERIFIED MD5: w19_rgb.mp4
+CHECKING EXISTING VIDEO: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w16_rgb.mp4
+ VERIFIED MD5: w16_rgb.mp4
+CHECKING EXISTING VIDEO: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_benchmark/source_videos/w17_rgb.mp4
+ VERIFIED MD5: w17_rgb.mp4
+Reading MM-Fit labels via HTTP Range (without downloading 3.6GB sensor ZIP)...
+== w19: 3 full labeled squat sets ==
+
+### w19 squat: 10 annotated reps, 18.5s, source offset 32.8s ###
+Reuse existing full-quality clip /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/source_quality_clip.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '556'}
+REUSING FULL-FRAME MEDIAPIPE: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/pose/analysis.json
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/upstream_work/9999.mp4 frames=556 fps=30.000 duration=18.5s
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python scripts/extract_efficientnet_features.py --data_dir /workspace/upstream_work --model_dir /models/efficientnet/fitness_ally_hypermodel --overwrite
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.68s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.68s/it]
+FEATURES VERIFIED: (74, 1280, 7, 5) timestamps: (74,)
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python /formsense-scripts/streamvlm_infer_maxquality.py --device cuda --llama-dir /models/llama2 --checkpoint /models/streamvlm/ckpts_streamvlm/state_dict.pth.tar --features /workspace/upstream_work/efficientnet_features/9999_features.npy --timestamps /workspace/upstream_work/efficientnet_features/9999_timestamps.npy --exercise squats --max-feedback-length 128 --output /workspace/streamvlm.json
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.29it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.02it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.86it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 74 visual features in ONE pass; length=18.27s; max feedback tokens=128
+Peak GPU memory: allocated=13.63 GiB, reserved=13.78 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 5 feedback events
+  @    2.50s Let's squat!
+  @    4.83s Nice!
+  @    6.83s We match-up!
+  @    9.08s Awesome keep it up.
+  @   11.92s You and Derek are killing it.
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/streamvlm_merge.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/pose/analysis.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/streamvlm.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/report.json
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01/report.json 
+feedback events: 5
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=5 VRAM=13.78
+
+### w19 squat: 10 annotated reps, 18.2s, source offset 81.3s ###
+Reuse existing full-quality clip /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/source_quality_clip.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '546'}
+REUSING FULL-FRAME MEDIAPIPE: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/pose/analysis.json
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/upstream_work/9999.mp4 frames=546 fps=30.000 duration=18.2s
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python scripts/extract_efficientnet_features.py --data_dir /workspace/upstream_work --model_dir /models/efficientnet/fitness_ally_hypermodel --overwrite
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.70s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.70s/it]
+FEATURES VERIFIED: (72, 1280, 7, 5) timestamps: (72,)
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python /formsense-scripts/streamvlm_infer_maxquality.py --device cuda --llama-dir /models/llama2 --checkpoint /models/streamvlm/ckpts_streamvlm/state_dict.pth.tar --features /workspace/upstream_work/efficientnet_features/9999_features.npy --timestamps /workspace/upstream_work/efficientnet_features/9999_timestamps.npy --exercise squats --max-feedback-length 128 --output /workspace/streamvlm.json
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.29it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.99it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.84it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 72 visual features in ONE pass; length=17.77s; max feedback tokens=128
+Peak GPU memory: allocated=13.64 GiB, reserved=13.78 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 6 feedback events
+  @    2.25s Let's go!
+  @    4.50s That's it
+  @    6.67s Nice
+  @    8.58s Don't leave! I need to keep counting.
+  @   12.83s You left again!
+  @   15.50s I need you to stay, so I can count those reps.
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/streamvlm_merge.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/pose/analysis.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/streamvlm.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/report.json
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02/report.json 
+feedback events: 6
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=5 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=6 VRAM=13.78
+
+### w19 squat: 10 annotated reps, 17.8s, source offset 128.0s ###
+Reuse existing full-quality clip /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/source_quality_clip.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '534'}
+REUSING FULL-FRAME MEDIAPIPE: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/pose/analysis.json
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/upstream_work/9999.mp4 frames=534 fps=30.000 duration=17.8s
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python scripts/extract_efficientnet_features.py --data_dir /workspace/upstream_work --model_dir /models/efficientnet/fitness_ally_hypermodel --overwrite
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.63s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.63s/it]
+FEATURES VERIFIED: (71, 1280, 7, 5) timestamps: (71,)
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python /formsense-scripts/streamvlm_infer_maxquality.py --device cuda --llama-dir /models/llama2 --checkpoint /models/streamvlm/ckpts_streamvlm/state_dict.pth.tar --features /workspace/upstream_work/efficientnet_features/9999_features.npy --timestamps /workspace/upstream_work/efficientnet_features/9999_timestamps.npy --exercise squats --max-feedback-length 128 --output /workspace/streamvlm.json
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.19it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.91it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.75it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 71 visual features in ONE pass; length=17.50s; max feedback tokens=128
+Peak GPU memory: allocated=13.63 GiB, reserved=13.78 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 4 feedback events
+  @    2.50s Let's squat!
+  @    5.08s That's it
+  @    7.75s Don't leave for the floor, get back to work!
+  @   10.92s Don't leave for the floor, get back to it!
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/streamvlm_merge.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/pose/analysis.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/streamvlm.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/report.json
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03/report.json 
+feedback events: 4
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=5 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=6 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=4 VRAM=13.78
+== w16: 3 full labeled bicep-curl sets ==
+
+### w16 bicep-curl: 10 annotated reps, 22.5s, source offset 2025.8s ###
+Reuse existing full-quality clip /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/source_quality_clip.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '676'}
+REUSING FULL-FRAME MEDIAPIPE: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/pose/analysis.json
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/upstream_work/9999.mp4 frames=676 fps=30.000 duration=22.5s
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python scripts/extract_efficientnet_features.py --data_dir /workspace/upstream_work --model_dir /models/efficientnet/fitness_ally_hypermodel --overwrite
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.95s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.95s/it]
+FEATURES VERIFIED: (90, 1280, 7, 5) timestamps: (90,)
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python /formsense-scripts/streamvlm_infer_maxquality.py --device cuda --llama-dir /models/llama2 --checkpoint /models/streamvlm/ckpts_streamvlm/state_dict.pth.tar --features /workspace/upstream_work/efficientnet_features/9999_features.npy --timestamps /workspace/upstream_work/efficientnet_features/9999_timestamps.npy --exercise bicep curls --max-feedback-length 128 --output /workspace/streamvlm.json
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.23it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.93it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.78it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 90 visual features in ONE pass; length=22.27s; max feedback tokens=128
+Peak GPU memory: allocated=13.62 GiB, reserved=13.77 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 0 feedback events
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/streamvlm_merge.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/pose/analysis.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/streamvlm.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/report.json
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01/report.json 
+feedback events: 0
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=5 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=6 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=4 VRAM=13.78
+ w16/bicep-curl: complete; labels=10 MediaPipe=5 feedback=0 VRAM=13.77
+
+### w16 bicep-curl: 10 annotated reps, 25.8s, source offset 2113.0s ###
+Reuse existing full-quality clip /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/source_quality_clip.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '775'}
+REUSING FULL-FRAME MEDIAPIPE: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/pose/analysis.json
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/upstream_work/9999.mp4 frames=775 fps=30.000 duration=25.8s
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python scripts/extract_efficientnet_features.py --data_dir /workspace/upstream_work --model_dir /models/efficientnet/fitness_ally_hypermodel --overwrite
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.07s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.07s/it]
+FEATURES VERIFIED: (103, 1280, 7, 5) timestamps: (103,)
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python /formsense-scripts/streamvlm_infer_maxquality.py --device cuda --llama-dir /models/llama2 --checkpoint /models/streamvlm/ckpts_streamvlm/state_dict.pth.tar --features /workspace/upstream_work/efficientnet_features/9999_features.npy --timestamps /workspace/upstream_work/efficientnet_features/9999_timestamps.npy --exercise bicep curls --max-feedback-length 128 --output /workspace/streamvlm.json
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.30it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.01it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.86it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 103 visual features in ONE pass; length=25.50s; max feedback tokens=128
+Peak GPU memory: allocated=13.68 GiB, reserved=13.84 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 3 feedback events
+  @    6.50s Come on! Let's get started!
+  @    8.83s That's not how you do bicep curls!
+  @   12.75s Try to use the preacher curls for this one instead.
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/streamvlm_merge.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/pose/analysis.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/streamvlm.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/report.json
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02/report.json 
+feedback events: 3
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=5 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=6 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=4 VRAM=13.78
+ w16/bicep-curl: complete; labels=10 MediaPipe=5 feedback=0 VRAM=13.77
+ w16/bicep-curl: complete; labels=10 MediaPipe=4 feedback=3 VRAM=13.84
+
+### w16 bicep-curl: 10 annotated reps, 27.3s, source offset 2200.1s ###
+Reuse existing full-quality clip /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/source_quality_clip.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '820'}
+REUSING FULL-FRAME MEDIAPIPE: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/pose/analysis.json
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/upstream_work/9999.mp4 frames=820 fps=30.000 duration=27.3s
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python scripts/extract_efficientnet_features.py --data_dir /workspace/upstream_work --model_dir /models/efficientnet/fitness_ally_hypermodel --overwrite
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.18s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.18s/it]
+FEATURES VERIFIED: (109, 1280, 7, 5) timestamps: (109,)
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python /formsense-scripts/streamvlm_infer_maxquality.py --device cuda --llama-dir /models/llama2 --checkpoint /models/streamvlm/ckpts_streamvlm/state_dict.pth.tar --features /workspace/upstream_work/efficientnet_features/9999_features.npy --timestamps /workspace/upstream_work/efficientnet_features/9999_timestamps.npy --exercise bicep curls --max-feedback-length 128 --output /workspace/streamvlm.json
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.24it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.96it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.80it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 109 visual features in ONE pass; length=27.00s; max feedback tokens=128
+Peak GPU memory: allocated=13.65 GiB, reserved=13.83 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 0 feedback events
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/streamvlm_merge.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/pose/analysis.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/streamvlm.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/report.json
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03/report.json 
+feedback events: 0
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=5 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=6 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=4 VRAM=13.78
+ w16/bicep-curl: complete; labels=10 MediaPipe=5 feedback=0 VRAM=13.77
+ w16/bicep-curl: complete; labels=10 MediaPipe=4 feedback=3 VRAM=13.84
+ w16/bicep-curl: complete; labels=10 MediaPipe=6 feedback=0 VRAM=13.83
+== w17: 3 full labeled shoulder-raise sets ==
+
+### w17 shoulder-raise: 10 annotated reps, 25.6s, source offset 1712.2s ###
+Reuse existing full-quality clip /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/source_quality_clip.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '769'}
+REUSING FULL-FRAME MEDIAPIPE: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/pose/analysis.json
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/upstream_work/9999.mp4 frames=769 fps=30.000 duration=25.6s
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python scripts/extract_efficientnet_features.py --data_dir /workspace/upstream_work --model_dir /models/efficientnet/fitness_ally_hypermodel --overwrite
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.05s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.05s/it]
+FEATURES VERIFIED: (102, 1280, 7, 5) timestamps: (102,)
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python /formsense-scripts/streamvlm_infer_maxquality.py --device cuda --llama-dir /models/llama2 --checkpoint /models/streamvlm/ckpts_streamvlm/state_dict.pth.tar --features /workspace/upstream_work/efficientnet_features/9999_features.npy --timestamps /workspace/upstream_work/efficientnet_features/9999_timestamps.npy --exercise shoulder raises --max-feedback-length 128 --output /workspace/streamvlm.json
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.27it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.00it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.84it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 102 visual features in ONE pass; length=25.27s; max feedback tokens=128
+Peak GPU memory: allocated=13.71 GiB, reserved=13.87 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 7 feedback events
+  @    4.50s I'm right here to learn some new tricks.
+  @    7.33s Nice
+  @    9.00s Keep your arms above your face.
+  @   10.92s Don't look at me, look at your shoulders.
+  @   13.50s Try to keep your head still and focus on the wrists.
+  @   17.50s There we go, keep it going.
+  @   20.75s Try to keep your head still next time.
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/streamvlm_merge.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/pose/analysis.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/streamvlm.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/report.json
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01/report.json 
+feedback events: 7
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=5 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=6 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=4 VRAM=13.78
+ w16/bicep-curl: complete; labels=10 MediaPipe=5 feedback=0 VRAM=13.77
+ w16/bicep-curl: complete; labels=10 MediaPipe=4 feedback=3 VRAM=13.84
+ w16/bicep-curl: complete; labels=10 MediaPipe=6 feedback=0 VRAM=13.83
+ w17/shoulder-raise: complete; labels=10 MediaPipe=0 feedback=7 VRAM=13.87
+
+### w17 shoulder-raise: 10 annotated reps, 23.9s, source offset 1784.9s ###
+Reuse existing full-quality clip /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/source_quality_clip.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '717'}
+REUSING FULL-FRAME MEDIAPIPE: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/pose/analysis.json
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/upstream_work/9999.mp4 frames=717 fps=30.000 duration=23.9s
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python scripts/extract_efficientnet_features.py --data_dir /workspace/upstream_work --model_dir /models/efficientnet/fitness_ally_hypermodel --overwrite
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.98s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.98s/it]
+FEATURES VERIFIED: (95, 1280, 7, 5) timestamps: (95,)
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python /formsense-scripts/streamvlm_infer_maxquality.py --device cuda --llama-dir /models/llama2 --checkpoint /models/streamvlm/ckpts_streamvlm/state_dict.pth.tar --features /workspace/upstream_work/efficientnet_features/9999_features.npy --timestamps /workspace/upstream_work/efficientnet_features/9999_timestamps.npy --exercise shoulder raises --max-feedback-length 128 --output /workspace/streamvlm.json
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.27it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.99it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.84it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 95 visual features in ONE pass; length=23.50s; max feedback tokens=128
+Peak GPU memory: allocated=13.7 GiB, reserved=13.86 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 5 feedback events
+  @    4.50s I'm here to learn new tricks, so let's make this one of the best.
+  @    7.33s Yes!
+  @    9.08s Don't forget to lift your arms up.
+  @   11.00s There's time for that later. Let's focus on the shoulder raises.
+  @   14.08s Let's try to do better next time.
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/streamvlm_merge.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/pose/analysis.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/streamvlm.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/report.json
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02/report.json 
+feedback events: 5
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=5 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=6 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=4 VRAM=13.78
+ w16/bicep-curl: complete; labels=10 MediaPipe=5 feedback=0 VRAM=13.77
+ w16/bicep-curl: complete; labels=10 MediaPipe=4 feedback=3 VRAM=13.84
+ w16/bicep-curl: complete; labels=10 MediaPipe=6 feedback=0 VRAM=13.83
+ w17/shoulder-raise: complete; labels=10 MediaPipe=0 feedback=7 VRAM=13.87
+ w17/shoulder-raise: complete; labels=10 MediaPipe=2 feedback=5 VRAM=13.86
+
+### w17 shoulder-raise: 10 annotated reps, 23.2s, source offset 1883.1s ###
+Reuse existing full-quality clip /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/source_quality_clip.mp4
+Full-quality clip: {'width': 1280, 'height': 720, 'r_frame_rate': '30/1', 'avg_frame_rate': '30/1', 'nb_frames': '697'}
+REUSING FULL-FRAME MEDIAPIPE: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/pose/analysis.json
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/qualcomm_prepare_video.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/source_quality_clip.mp4 /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/upstream_work
+QUALCOMM VIDEO READY: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/upstream_work/9999.mp4 frames=697 fps=30.000 duration=23.2s
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python scripts/extract_efficientnet_features.py --data_dir /workspace/upstream_work --model_dir /models/efficientnet/fitness_ally_hypermodel --overwrite
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:01<00:00,  1.94s/it]
+100%|██████████| 1/1 [00:01<00:00,  1.94s/it]
+FEATURES VERIFIED: (93, 1280, 7, 5) timestamps: (93,)
++ docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=nvidia.com/gpu=all -e HOME=/tmp --user 1000:1000 --ipc=host --shm-size=8g -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/external/FitCoach:/fitcoach:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/scripts:/formsense-scripts:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/models/qualcomm:/models:ro -v /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03:/workspace -w /fitcoach -e PYTHONPATH=/fitcoach:/formsense-scripts formsense-fitcoach-upstream:latest python /formsense-scripts/streamvlm_infer_maxquality.py --device cuda --llama-dir /models/llama2 --checkpoint /models/streamvlm/ckpts_streamvlm/state_dict.pth.tar --features /workspace/upstream_work/efficientnet_features/9999_features.npy --timestamps /workspace/upstream_work/efficientnet_features/9999_timestamps.npy --exercise shoulder raises --max-feedback-length 128 --output /workspace/streamvlm.json
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.26it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.98it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.82it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 93 visual features in ONE pass; length=23.00s; max feedback tokens=128
+Peak GPU memory: allocated=13.68 GiB, reserved=13.84 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 4 feedback events
+  @    4.50s Yes, that's it. Keep it coming.
+  @    6.75s Try to keep your arms straight and straight your hands in front of your face.
+  @    9.42s Don't give up! Keep up the shoulder raises.
+  @   12.58s Yes! Yes! That's better!
++ /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/.venv/bin/python scripts/streamvlm_merge.py /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/pose/analysis.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/streamvlm.json /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/report.json
+Saved /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03/report.json 
+feedback events: 4
+UPDATED BENCHMARK /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=5 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=6 VRAM=13.78
+ w19/squat: complete; labels=10 MediaPipe=10 feedback=4 VRAM=13.78
+ w16/bicep-curl: complete; labels=10 MediaPipe=5 feedback=0 VRAM=13.77
+ w16/bicep-curl: complete; labels=10 MediaPipe=4 feedback=3 VRAM=13.84
+ w16/bicep-curl: complete; labels=10 MediaPipe=6 feedback=0 VRAM=13.83
+ w17/shoulder-raise: complete; labels=10 MediaPipe=0 feedback=7 VRAM=13.87
+ w17/shoulder-raise: complete; labels=10 MediaPipe=2 feedback=5 VRAM=13.86
+ w17/shoulder-raise: complete; labels=10 MediaPipe=6 feedback=4 VRAM=13.84
+
+FINAL CSV: /home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/summary.csv

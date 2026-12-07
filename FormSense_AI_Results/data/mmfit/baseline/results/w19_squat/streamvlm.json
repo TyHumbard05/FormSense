@@ -1,0 +1,45 @@
+{
+  "model": "Qualcomm Stream-VLM",
+  "device": "cuda",
+  "exercise": "squats",
+  "feedback": [
+    {
+      "timeSeconds": 5.69,
+      "text": "Let's go, I need you to go deep on those squats.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 9.11,
+      "text": "Come on! I need you to get those legs down low.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 11.77,
+      "text": "I am still waiting for those squats.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 12.69,
+      "text": "Let's get started!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 14.77,
+      "text": "Good. Keep your hands on your top of your head and look straight ahead.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 17.69,
+      "text": "Focus on your form and we can add in the squats later.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    }
+  ],
+  "status": "complete",
+  "warning": "Generated coaching is unverified; may miss or invent form errors."
+}

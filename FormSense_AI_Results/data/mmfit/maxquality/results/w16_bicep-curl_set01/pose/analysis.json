@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0",
+  "exercise": "bicep-curl",
+  "repCount": 5,
+  "framesProcessed": 676,
+  "framesWithUsablePose": 674,
+  "usablePoseFraction": 0.997,
+  "repetitions": [
+    {
+      "repNumber": 1,
+      "endMillis": 4533,
+      "estimatedDurationMs": 967,
+      "motionMinAngleDegrees": 1.62,
+      "motionMaxAngleDegrees": 162.08,
+      "feedback": []
+    },
+    {
+      "repNumber": 2,
+      "endMillis": 8666,
+      "estimatedDurationMs": 866,
+      "motionMinAngleDegrees": 0.76,
+      "motionMaxAngleDegrees": 162.88,
+      "feedback": []
+    },
+    {
+      "repNumber": 3,
+      "endMillis": 10466,
+      "estimatedDurationMs": 233,
+      "motionMinAngleDegrees": 16.26,
+      "motionMaxAngleDegrees": 169.89,
+      "feedback": []
+    },
+    {
+      "repNumber": 4,
+      "endMillis": 12733,
+      "estimatedDurationMs": 900,
+      "motionMinAngleDegrees": 3.42,
+      "motionMaxAngleDegrees": 154.19,
+      "feedback": []
+    },
+    {
+      "repNumber": 5,
+      "endMillis": 16733,
+      "estimatedDurationMs": 1000,
+      "motionMinAngleDegrees": 4.23,
+      "motionMaxAngleDegrees": 157.81,
+      "feedback": []
+    }
+  ],
+  "events": [
+    {
+      "timestampMillis": 4533,
+      "type": "rep_completed",
+      "repNumber": 1
+    },
+    {
+      "timestampMillis": 8666,
+      "type": "rep_completed",
+      "repNumber": 2
+    },
+    {
+      "timestampMillis": 10466,
+      "type": "rep_completed",
+      "repNumber": 3
+    },
+    {
+      "timestampMillis": 12733,
+      "type": "rep_completed",
+      "repNumber": 4
+    },
+    {
+      "timestampMillis": 16733,
+      "type": "rep_completed",
+      "repNumber": 5
+    }
+  ],
+  "lastResult": {
+    "schemaVersion": "1.0",
+    "timestampMillis": 22500,
+    "exercise": "bicep-curl",
+    "phase": "Descending",
+    "repCount": 5,
+    "formScore": null,
+    "completedRepScore": null,
+    "kneeAngleDegrees": null,
+    "hipAngleDegrees": null,
+    "feedback": [
+      {
+        "code": "camera_visibility",
+        "title": "Adjust camera",
+        "message": "Make sure your full body and moving joints are visible before continuing.",
+        "severity": "Coaching",
+        "source": "visibility_check"
+      }
+    ],
+    "modelVersion": "formsense-ai-0.1.0-mediapipe-full-rules",
+    "detectionStatus": "multiple_people",
+    "poseConfidence": 0.0,
+    "angles2d": {},
+    "motionSignalAngleDegrees": null,
+    "supportedErrorDetection": "reviewed_rules_only",
+    "formEvaluationValidated": false
+  },
+  "formScore": null,
+  "formEvaluationValidated": false,
+  "warning": "Rep counts/2D angles are experimental. No correctness or medical claim without reviewed labels.",
+  "videoName": "source_quality_clip.mp4",
+  "sampleFps": 30.0,
+  "framesDecoded": 676,
+  "durationSecondsAnalyzed": 22.533,
+  "poseFile": "poses.jsonl",
+  "annotatedVideoFile": "annotated.mp4",
+  "frameSampling": "ALL DECODED FRAMES"
+}

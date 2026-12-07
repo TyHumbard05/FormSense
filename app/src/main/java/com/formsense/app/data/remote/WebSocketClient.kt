@@ -21,7 +21,7 @@ import javax.inject.Singleton
 class WebSocketClient @Inject constructor(private val client: OkHttpClient) {
     @Volatile private var webSocket: WebSocket? = null
     // Android emulator -> host machine. For a physical device, use the host's LAN IP.
-    private val socketUrl = "ws://localhost:5000/api/camera_socket"
+    private val socketUrl = "ws://10.0.2.2:5000/api/camera_socket"
     private val _isConnected = MutableStateFlow(false)
     val isConnected: StateFlow<Boolean> = _isConnected.asStateFlow()
     private val _messages = MutableSharedFlow<String>(extraBufferCapacity = 64)

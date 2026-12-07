@@ -1,0 +1,10 @@
+workout,exercise,source_label,expected_reps,counted_reps,absolute_error,coaching_events,peak_gpu_vram_gib,full_clip_single_pass,status,result_directory,error
+w19,squat,squats,10,10,0,5,13.78,True,complete,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set01,
+w19,squat,squats,10,10,0,6,13.78,True,complete,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set02,
+w19,squat,squats,10,10,0,4,13.78,True,complete,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w19_squat_set03,
+w16,bicep-curl,bicep_curls,10,5,5,0,13.77,True,complete,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set01,
+w16,bicep-curl,bicep_curls,10,4,6,3,13.84,True,complete,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set02,
+w16,bicep-curl,bicep_curls,10,6,4,0,13.83,True,complete,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w16_bicep-curl_set03,
+w17,shoulder-raise,lateral_shoulder_raises,10,0,10,7,13.87,True,complete,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set01,
+w17,shoulder-raise,lateral_shoulder_raises,10,2,8,5,13.86,True,complete,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set02,
+w17,shoulder-raise,lateral_shoulder_raises,10,6,4,4,13.84,True,complete,/home/aiforthepeople/formsense_ai_streamvlm_3090/ai/output/mmfit_maxquality/results/w17_shoulder-raise_set03,

@@ -1,0 +1,36 @@
+{
+  "model": "Qualcomm Stream-VLM (original checkpoint)",
+  "device": "cuda",
+  "exercise": "squats",
+  "wholeSetSinglePass": true,
+  "visualFeatures": 297,
+  "visualFeaturesPerSecond": 4,
+  "maxFeedbackLength": 128,
+  "modelLoadSeconds": 34.67,
+  "inferenceSeconds": 12.24,
+  "peakCudaMemoryAllocatedGiB": 13.95,
+  "peakCudaMemoryReservedGiB": 15.07,
+  "promptType": "exercise name supplied; this is NOT blind exercise recognition",
+  "feedback": [
+    {
+      "timeSeconds": 4.75,
+      "text": "Let's squat!",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 7.33,
+      "text": "Yes, that's it. Keep it coming.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    },
+    {
+      "timeSeconds": 12.08,
+      "text": "We can always come back to these later.",
+      "source": "qualcomm-streamvlm",
+      "reviewed": false
+    }
+  ],
+  "status": "complete",
+  "warning": "Generated coaching is unverified; may miss or invent form errors."
+}

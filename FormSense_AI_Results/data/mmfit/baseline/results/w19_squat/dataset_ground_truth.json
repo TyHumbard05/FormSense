@@ -1,0 +1,14 @@
+{
+  "start_frame": 1014,
+  "end_frame": 1510,
+  "gt_reps": 10,
+  "activity": "squats",
+  "start_seconds": 32.8,
+  "duration_seconds": 18.533,
+  "full_set_in_clip": true,
+  "dataset": "MM-Fit",
+  "dataset_record": "https://zenodo.org/records/7672767",
+  "video_id": "w19",
+  "exercise": "squat",
+  "warning": "Ground-truth reps apply only to the full set; frame timing is approximate and must be reviewed."
+}

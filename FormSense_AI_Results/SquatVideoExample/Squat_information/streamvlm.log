@@ -1,0 +1,12 @@
+Loading original Qualcomm Stream-VLM on cuda
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.99it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.84it/s]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+'str' object has no attribute 'model' <class 'function'>  cannot be sent to  cuda
+GPU: NVIDIA GeForce RTX 3090
+WHOLE-SET INFERENCE: 297 visual features in ONE pass; length=74.00s; max feedback tokens=128
+Peak GPU memory: allocated=13.95 GiB, reserved=15.07 GiB
+QUALCOMM WHOLE-SET GENERATION COMPLETE 3 feedback events
+  @    4.75s Let's squat!
+  @    7.33s Yes, that's it. Keep it coming.
+  @   12.08s We can always come back to these later.

@@ -69,24 +69,7 @@ fun WorkoutDetailScreen(
 ) {
     // Storage list of created custom workouts
     val customWorkouts = remember {
-        mutableStateListOf(
-            CustomWorkoutPlan(
-                id = 1L,
-                title = "Leg & Core Power Routine",
-                dateCreatedText = "Created Yesterday",
-                exerciseCount = 3,
-                totalSets = 9,
-                totalReps = 36,
-            ),
-            CustomWorkoutPlan(
-                id = 2L,
-                title = "Upper Body Pump & Posture",
-                dateCreatedText = "Created 3 days ago",
-                exerciseCount = 2,
-                totalSets = 6,
-                totalReps = 24,
-            ),
-        )
+        mutableStateListOf<CustomWorkoutPlan>()
     }
 
     var workoutToDelete by remember { mutableStateOf<CustomWorkoutPlan?>(null) }
